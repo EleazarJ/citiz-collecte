@@ -18,12 +18,16 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 # Nom du dossier : numéro du fournisseur Citiz (lu dans l'adresse « Lien vers l'API » du jeu de
-# données sur transport.data.gouv.fr : https://backend.citiz.fr/public/provider/<numéro>/gbfs/...)
+# données sur transport.data.gouv.fr : https://backend.citiz.fr/public/provider/<numéro>/gbfs/...),
+# ou adresse complète d'un fichier gbfs.json pour les réseaux publiés ailleurs.
 RESEAUX = {
     "hauts-de-france": 16,           # Lille, Roubaix, Tourcoing, Arras, Douai…
     "grand-poitiers": 9,
     "la-rochelle": 18,
     "bourgogne-franche-comte": 2,    # Besançon, Dijon, Autun…
+    "grand-est": 1,                  # Strasbourg, Metz, Nancy, Mulhouse…
+    "auvergne-rhone-alpes": 5,       # Grenoble, Saint-Étienne, Chambéry…
+    "lyon": "https://data.grandlyon.com/files/rdata/lpa_mobilite.donnees/gbfs.json",   # Citiz LPA
 }
 BASE = os.environ.get("CITIZ_BASE", "https://backend.citiz.fr/public/provider")
 VERSIONS = ("3.0", "v3.0")           # les deux chemins sont publiés selon les réseaux
@@ -47,12 +51,13 @@ def lire(url, essais=3):
             time.sleep(5 * (k + 1))
 
 
-def adresses(fournisseur):
+def adresses(source):
     """Adresses des fichiers du réseau, lues dans gbfs.json (GBFS 3.0 ; 2.x accepté)."""
+    candidates = [source] if isinstance(source, str) else [f"{BASE}/{source}/gbfs/{v}/gbfs.json" for v in VERSIONS]
     erreur = None
-    for version in VERSIONS:
+    for url in candidates:
         try:
-            gbfs = lire(f"{BASE}/{fournisseur}/gbfs/{version}/gbfs.json")
+            gbfs = lire(url)
             break
         except Exception as e:
             erreur = e
@@ -99,39 +104,50 @@ def ajouter(fichier, entetes, lignes):
         ecrivain.writerows(lignes)
 
 
-def collecter(nom, fournisseur, maintenant):
-    urls = adresses(fournisseur)
+def collecter(nom, source, maintenant):
+    urls = adresses(source)
     stations = lire(urls["station_information"])["data"]["stations"]
-    flux_vehicules = lire(urls["vehicle_status"])
-    vehicules = flux_vehicules["data"].get("vehicles") or flux_vehicules["data"].get("bikes") or []
-    position = {str(s["station_id"]): (s["lat"], s["lon"]) for s in stations}
-    jour = maintenant.strftime("%Y-%m-%d")
+    jour, heure = maintenant.strftime("%Y-%m-%d"), maintenant.strftime("%H:%M")
     archiver_stations(DONNEES / nom / "stations", stations, jour)
+    cle = next((k for k in ("vehicle_status", "free_bike_status") if k in urls), None)
 
-    lignes = []
-    for v in vehicules:
-        station = str(v.get("station_id") or v.get("home_station_id") or "")
-        hors = ""
-        if station in position and v.get("lat") is not None and v.get("lon") is not None:
-            hors = int(distance_m(v["lat"], v["lon"], *position[station]) > SEUIL_HORS_STATION)
-        lignes.append([maintenant.strftime("%H:%M"), v.get("vehicle_id", v.get("bike_id")), station,
-                       int(bool(v.get("is_reserved"))), int(bool(v.get("is_disabled"))), hors,
-                       horodatage(v.get("last_reported"))])
-    ajouter(DONNEES / nom / "vehicules" / f"{jour}.csv", COLONNES, lignes)
-    reservees = sum(l[3] for l in lignes)
+    if cle:     # cas normal : une ligne par voiture
+        flux = lire(urls[cle])
+        vehicules = flux["data"].get("vehicles") or flux["data"].get("bikes") or []
+        position = {str(s["station_id"]): (s["lat"], s["lon"]) for s in stations}
+        lignes = []
+        for v in vehicules:
+            station = str(v.get("station_id") or v.get("home_station_id") or "")
+            hors = ""
+            if station in position and v.get("lat") is not None and v.get("lon") is not None:
+                hors = int(distance_m(v["lat"], v["lon"], *position[station]) > SEUIL_HORS_STATION)
+            lignes.append([heure, v.get("vehicle_id", v.get("bike_id")), station,
+                           int(bool(v.get("is_reserved"))), int(bool(v.get("is_disabled"))), hors,
+                           horodatage(v.get("last_reported"))])
+        ajouter(DONNEES / nom / "vehicules" / f"{jour}.csv", COLONNES, lignes)
+        voitures, reservees = len(lignes), sum(l[3] for l in lignes)
+    else:       # flux sans liste de voitures : nombre de voitures disponibles par station
+        flux = lire(urls["station_status"])
+        lignes = [[heure, s["station_id"], s.get("num_vehicles_available", s.get("num_bikes_available", "")),
+                   int(bool(s.get("is_renting", True)))] for s in flux["data"]["stations"]]
+        ajouter(DONNEES / nom / "stations_etat" / f"{jour}.csv", ["heure", "station", "disponibles", "ouverte"], lignes)
+        voitures = sum(l[2] for l in lignes if isinstance(l[2], (int, float)))
+        reservees = ""
+
     ajouter(DONNEES / nom / "journal.csv", ["collecte", "maj_flux", "stations", "voitures", "reservees"],
-            [[maintenant.isoformat(timespec="minutes"), horodatage(flux_vehicules.get("last_updated")),
-              len(stations), len(lignes), reservees]])
-    return len(stations), len(lignes), reservees
+            [[maintenant.isoformat(timespec="minutes"), horodatage(flux.get("last_updated")),
+              len(stations), voitures, reservees]])
+    return len(stations), voitures, reservees, cle is not None
 
 
 def main():
     maintenant = datetime.now(timezone.utc).astimezone(PARIS).replace(second=0, microsecond=0)
     echecs = 0
-    for nom, fournisseur in RESEAUX.items():
+    for nom, source in RESEAUX.items():
         try:
-            n_stations, n_voitures, n_reservees = collecter(nom, fournisseur, maintenant)
-            print(f"{nom} : {n_stations} stations, {n_voitures} voitures dont {n_reservees} réservées")
+            n_stations, n_voitures, n_reservees, par_voiture = collecter(nom, source, maintenant)
+            print(f"{nom} : {n_stations} stations, {n_voitures} voitures dont {n_reservees} réservées" if par_voiture
+                  else f"{nom} : {n_stations} stations, {n_voitures} voitures disponibles (flux sans liste de voitures)")
         except Exception as e:
             echecs += 1
             print(f"{nom} : échec ({type(e).__name__}: {e})", file=sys.stderr)

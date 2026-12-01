@@ -6,14 +6,17 @@ Ce dépôt interroge à intervalles réguliers les flux GBFS publiés en donnée
 
 ## Réseaux suivis
 
-| Dossier | Réseau | Fournisseur Citiz |
+| Dossier | Réseau | Source |
 |---|---|---|
-| `hauts-de-france` | Lille, Roubaix, Tourcoing, Villeneuve-d'Ascq, Arras, Douai… | 16 |
-| `grand-poitiers` | Grand Poitiers | 9 |
-| `la-rochelle` | Agglomération de La Rochelle | 18 |
-| `bourgogne-franche-comte` | Besançon, Dijon, Autun… | 2 |
+| `hauts-de-france` | Lille, Roubaix, Tourcoing, Villeneuve-d'Ascq, Arras, Douai… | fournisseur Citiz 16 |
+| `grand-poitiers` | Grand Poitiers | fournisseur 9 |
+| `la-rochelle` | Agglomération de La Rochelle | fournisseur 18 |
+| `bourgogne-franche-comte` | Besançon, Dijon, Autun… | fournisseur 2 |
+| `grand-est` | Strasbourg, Metz, Nancy, Mulhouse… | fournisseur 1 |
+| `auvergne-rhone-alpes` | Grenoble, Saint-Étienne, Chambéry… | fournisseur 5 |
+| `lyon` | Métropole de Lyon (Citiz LPA) | flux publié par la Métropole de Lyon sur data.grandlyon.com |
 
-Pour ajouter un réseau : ouvrir sa page sur [transport.data.gouv.fr](https://transport.data.gouv.fr/datasets?q=citiz), lire le numéro dans l'adresse « Lien vers l'API » (`https://backend.citiz.fr/public/provider/<numéro>/gbfs/...`) et l'ajouter au dictionnaire `RESEAUX` de `collecte.py`.
+Pour ajouter un réseau : ouvrir sa page sur [transport.data.gouv.fr](https://transport.data.gouv.fr/datasets?q=citiz), lire le numéro dans l'adresse « Lien vers l'API » (`https://backend.citiz.fr/public/provider/<numéro>/gbfs/...`) et l'ajouter au dictionnaire `RESEAUX` de `collecte.py`. Pour un réseau publié ailleurs, on peut donner directement l'adresse de son fichier `gbfs.json`.
 
 ## Ce qui est collecté, et ce qui ne l'est pas
 
@@ -30,13 +33,14 @@ Pour ajouter un réseau : ouvrir sa page sur [transport.data.gouv.fr](https://tr
 
 Également :
 - `donnees/<réseau>/journal.csv` : une ligne par passage (heure, date du flux, nombre de stations, de voitures, de voitures réservées) ;
-- `donnees/<réseau>/stations/<jour>.json` : la liste des stations, archivée seulement quand elle change.
+- `donnees/<réseau>/stations/<jour>.json` : la liste des stations, archivée seulement quand elle change ;
+- si un flux ne publie pas la liste de ses voitures (cas possible pour Lyon, dont le format n'a pas été vérifié), `donnees/<réseau>/stations_etat/<jour>.csv` à la place : une ligne par station (heure, station, voitures disponibles, station ouverte). Le message du passage l'indique : « flux sans liste de voitures ».
 
 **Les coordonnées GPS des voitures ne sont pas conservées.** Le flux publie la dernière position des voitures en location ; en garder l'historique permettrait de reconstituer des trajets d'usagers. Seule l'indication « hors de sa station » est gardée.
 
 ## Cadre
 
-- Les flux sont publiés par Citiz sur le point d'accès national aux données de mobilité, au titre de l'article L. 1115-1 du code des transports, sous **Licence Ouverte 2.0** : réutilisation libre, y compris la republication, à condition de citer la source et la date de mise à jour. Mention à reprendre : *Source : Citiz, flux GBFS publiés sur transport.data.gouv.fr (Licence Ouverte 2.0), collectés du … au …*
+- Les flux sont publiés sur le point d'accès national aux données de mobilité, au titre de l'article L. 1115-1 du code des transports, sous **Licence Ouverte 2.0** (vérifié pour les Hauts-de-France, La Rochelle, la Bourgogne-Franche-Comté et Lyon ; à vérifier sur la page des autres jeux) : réutilisation libre, y compris la republication, à condition de citer la source et la date de mise à jour. Mention à reprendre : *Source : Citiz, flux GBFS publiés sur transport.data.gouv.fr (Licence Ouverte 2.0), collectés du … au …*
 - Le flux se met à jour toutes les 5 minutes ; la collecte l'interroge toutes les 15 (ou 30) minutes, et s'identifie auprès du serveur.
 
 ## Installation
@@ -56,7 +60,7 @@ Pour ajouter un réseau : ouvrir sa page sur [transport.data.gouv.fr](https://tr
 
 **Dépôt public ou privé.** Les deux fonctionnent. Public : gratuit et sans limite, collecte toutes les 15 minutes. Privé : le compte gratuit dispose de 2 000 minutes par mois, et chaque passage compte pour au moins une minute ; dans `.github/workflows/collecte.yml`, remplacer la ligne `cron` par `- cron: "7,37 * * * *"` (toutes les 30 minutes, environ 1 500 minutes par mois).
 
-**Volume.** Environ 6 Ko par passage pour les Hauts-de-France (163 voitures), soit 1 à 2 Mo par jour pour les quatre réseaux en collecte au quart d'heure : quelques dizaines de Mo par mois avant compression par Git.
+**Volume.** Environ 40 octets par voiture et par passage (6 Ko pour les Hauts-de-France et leurs 163 voitures). Avec les sept réseaux, de l'ordre de 5 à 6 Mo par jour en collecte au quart d'heure, soit 150 à 200 Mo par mois avant compression ; Git compresse fortement ce type de fichier, mais le dépôt grossit : prévoir d'arrêter la collecte, ou de retirer des réseaux, au bout de quelques mois.
 
 **Interruptions.** GitHub peut décaler un passage de quelques minutes, voire en sauter un aux heures chargées : le fichier `journal.csv` permet de repérer les trous. Dans un dépôt public, GitHub désactive les tâches programmées après 60 jours sans activité ; les commits de la collecte devraient suffire à l'éviter, et GitHub prévient par courriel avant de le faire.
 
