@@ -1,2 +1,18 @@
-__pycache__/
+# Fichiers nationaux téléchargés pour reconstruire les extraits de la CUD (volumineux)
+cud/data/
+# Réponses brutes des serveurs OpenStreetMap
+cud/cache/osmnx/
+# Essais enregistrés depuis le panneau de réglages
+cud/outputs/*reglages*
+
+# Python et Jupyter
 .ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Systèmes
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,119 @@
+﻿scenario,site,phase,commune,lon,lat
+Référence,36,Phase 1,Grand-Fort-Philippe,2.106703,51.001606
+Référence,212,Phase 1,Gravelines,2.134086,50.989749
+Référence,349,Phase 1,Bourbourg,2.195667,50.946326
+Référence,498,Phase 1,Loon-Plage,2.222716,50.994686
+Référence,814,Phase 1,Grande-Synthe,2.305107,51.01922
+Référence,1225,Phase 1,Dunkerque,2.340894,51.03004
+Référence,1367,Phase 1,Dunkerque,2.35044,51.028837
+Référence,1535,Phase 1,Cappelle-la-Grande,2.365527,50.998407
+Référence,1598,Phase 1,Dunkerque,2.369278,51.030469
+Référence,1757,Phase 1,Dunkerque,2.377987,51.027108
+Référence,1802,Phase 1,Dunkerque,2.378941,51.035203
+Référence,1845,Phase 1,Dunkerque,2.380635,51.041302
+Référence,2009,Phase 1,Dunkerque,2.387694,51.046811
+Référence,2118,Phase 1,Dunkerque,2.393413,51.040713
+Référence,2154,Phase 1,Coudekerque-Branche,2.396303,51.027301
+Référence,2352,Phase 1,Téteghem-Coudekerque-Village,2.411845,51.034134
+Référence,2381,Phase 1,Dunkerque,2.412716,51.04963
+Référence,2536,Phase 1,Leffrinckoucke,2.434302,51.049973
+Référence,2785,Phase 1,Bray-Dunes,2.516511,51.078727
+Référence,2852,Phase 1,Ghyvelde,2.526686,51.051821
+Référence,806,Phase 2,Grande-Synthe,2.305525,51.011028
+Référence,938,Phase 2,Grande-Synthe,2.314159,51.019378
+Référence,1167,Phase 2,Dunkerque,2.336361,51.024242
+Référence,1336,Phase 2,Dunkerque,2.349822,51.02279
+Référence,1482,Phase 2,Dunkerque,2.359855,51.023355
+Référence,1489,Phase 2,Dunkerque,2.359551,51.030589
+Référence,2207,Phase 2,Dunkerque,2.398704,51.04646
+Référence,2281,Phase 2,Dunkerque,2.405015,51.041496
+Référence,679,Phase 3,Grande-Synthe,2.295374,51.007864
+Référence,721,Phase 3,Grande-Synthe,2.298809,51.014964
+Référence,1064,Phase 3,Dunkerque,2.328011,51.030325
+Référence,1345,Phase 3,Dunkerque,2.349443,51.034632
+Référence,1591,Phase 3,Dunkerque,2.368992,51.024427
+Référence,1629,Phase 3,Coudekerque-Branche,2.37202,51.017169
+Référence,1860,Phase 3,Coudekerque-Branche,2.381865,51.018088
+Lancement test,774,Phase 1,Grande-Synthe,2.303008,51.014822
+Lancement test,1598,Phase 1,Dunkerque,2.369278,51.030469
+Lancement test,1802,Phase 1,Dunkerque,2.378941,51.035203
+Lancement test,2154,Phase 1,Coudekerque-Branche,2.396303,51.027301
+Lancement test,1221,Phase 2,Dunkerque,2.340144,51.027054
+Lancement test,1757,Phase 2,Dunkerque,2.377987,51.027108
+Lancement test,2034,Phase 2,Dunkerque,2.389025,51.041586
+Lancement test,2166,Phase 2,Dunkerque,2.395777,51.045704
+Agglomérations bien équipées,36,Phase 1,Grand-Fort-Philippe,2.106703,51.001606
+Agglomérations bien équipées,212,Phase 1,Gravelines,2.134086,50.989749
+Agglomérations bien équipées,349,Phase 1,Bourbourg,2.195667,50.946326
+Agglomérations bien équipées,498,Phase 1,Loon-Plage,2.222716,50.994686
+Agglomérations bien équipées,774,Phase 1,Grande-Synthe,2.303008,51.014822
+Agglomérations bien équipées,1221,Phase 1,Dunkerque,2.340144,51.027054
+Agglomérations bien équipées,1535,Phase 1,Cappelle-la-Grande,2.365527,50.998407
+Agglomérations bien équipées,1598,Phase 1,Dunkerque,2.369278,51.030469
+Agglomérations bien équipées,1757,Phase 1,Dunkerque,2.377987,51.027108
+Agglomérations bien équipées,1802,Phase 1,Dunkerque,2.378941,51.035203
+Agglomérations bien équipées,2061,Phase 1,Dunkerque,2.390577,51.041932
+Agglomérations bien équipées,2154,Phase 1,Coudekerque-Branche,2.396303,51.027301
+Agglomérations bien équipées,2352,Phase 1,Téteghem-Coudekerque-Village,2.411845,51.034134
+Agglomérations bien équipées,2536,Phase 1,Leffrinckoucke,2.434302,51.049973
+Agglomérations bien équipées,2785,Phase 1,Bray-Dunes,2.516511,51.078727
+Agglomérations bien équipées,2852,Phase 1,Ghyvelde,2.526686,51.051821
+Agglomérations bien équipées,916,Phase 2,Grande-Synthe,2.312552,51.017823
+Agglomérations bien équipées,1846,Phase 2,Dunkerque,2.38015,51.041966
+Agglomérations bien équipées,2167,Phase 2,Dunkerque,2.395626,51.047265
+Agglomérations bien équipées,2381,Phase 2,Dunkerque,2.412716,51.04963
+Logique d'opérateur,774,Phase 1,Grande-Synthe,2.303008,51.014822
+Logique d'opérateur,1221,Phase 1,Dunkerque,2.340144,51.027054
+Logique d'opérateur,1598,Phase 1,Dunkerque,2.369278,51.030469
+Logique d'opérateur,1758,Phase 1,Dunkerque,2.377134,51.02791
+Logique d'opérateur,1802,Phase 1,Dunkerque,2.378941,51.035203
+Logique d'opérateur,1881,Phase 1,Dunkerque,2.381559,51.04118
+Logique d'opérateur,2040,Phase 1,Dunkerque,2.388905,51.046793
+Logique d'opérateur,2118,Phase 1,Dunkerque,2.393413,51.040713
+Logique d'opérateur,2154,Phase 1,Coudekerque-Branche,2.396303,51.027301
+Logique d'opérateur,2207,Phase 1,Dunkerque,2.398704,51.04646
+Logique d'opérateur,2281,Phase 1,Dunkerque,2.405015,51.041496
+Logique d'opérateur,2381,Phase 1,Dunkerque,2.412716,51.04963
+Logique d'opérateur,858,Phase 2,Grande-Synthe,2.3082,51.02034
+Logique d'opérateur,1317,Phase 2,Dunkerque,2.347934,51.031161
+Logique d'opérateur,1336,Phase 2,Dunkerque,2.349822,51.02279
+Logique d'opérateur,1444,Phase 2,Dunkerque,2.356122,51.028788
+Logique d'opérateur,1482,Phase 2,Dunkerque,2.359855,51.023355
+Logique d'opérateur,1684,Phase 2,Coudekerque-Branche,2.375341,51.018131
+Logique d'opérateur,1933,Phase 2,Coudekerque-Branche,2.384554,51.01862
+Logique d'opérateur,2526,Phase 2,Dunkerque,2.432856,51.05055
+Marche courte,40,Phase 1,Grand-Fort-Philippe,2.107832,50.997427
+Marche courte,231,Phase 1,Gravelines,2.13692,50.991261
+Marche courte,349,Phase 1,Bourbourg,2.195667,50.946326
+Marche courte,500,Phase 1,Loon-Plage,2.223824,50.996232
+Marche courte,774,Phase 1,Grande-Synthe,2.303008,51.014822
+Marche courte,1187,Phase 1,Dunkerque,2.33861,51.029067
+Marche courte,1200,Phase 1,Dunkerque,2.340076,51.024751
+Marche courte,1535,Phase 1,Cappelle-la-Grande,2.365527,50.998407
+Marche courte,1598,Phase 1,Dunkerque,2.369278,51.030469
+Marche courte,1726,Phase 1,Dunkerque,2.375921,51.028147
+Marche courte,1763,Phase 1,Dunkerque,2.377765,51.032387
+Marche courte,1768,Phase 1,Dunkerque,2.377949,51.036798
+Marche courte,2034,Phase 1,Dunkerque,2.389025,51.041586
+Marche courte,2166,Phase 1,Dunkerque,2.395777,51.045704
+Marche courte,2176,Phase 1,Coudekerque-Branche,2.397642,51.027879
+Marche courte,2336,Phase 1,Téteghem-Coudekerque-Village,2.41068,51.032528
+Marche courte,2381,Phase 1,Dunkerque,2.412716,51.04963
+Marche courte,2536,Phase 1,Leffrinckoucke,2.434302,51.049973
+Marche courte,2783,Phase 1,Bray-Dunes,2.516798,51.076599
+Marche courte,2853,Phase 1,Ghyvelde,2.526168,51.052863
+Marche courte,858,Phase 2,Grande-Synthe,2.3082,51.02034
+Marche courte,1312,Phase 2,Dunkerque,2.348218,51.021287
+Marche courte,1367,Phase 2,Dunkerque,2.35044,51.028837
+Marche courte,1459,Phase 2,Dunkerque,2.357825,51.023404
+Marche courte,1489,Phase 2,Dunkerque,2.359551,51.030589
+Marche courte,1538,Phase 2,Dunkerque,2.365478,51.026023
+Marche courte,1946,Phase 2,Dunkerque,2.384722,51.035238
+Marche courte,2281,Phase 2,Dunkerque,2.405015,51.041496
+Marche courte,784,Phase 3,Grande-Synthe,2.304368,51.008889
+Marche courte,965,Phase 3,Grande-Synthe,2.31664,51.017822
+Marche courte,1047,Phase 3,Dunkerque,2.32623,51.026701
+Marche courte,1684,Phase 3,Coudekerque-Branche,2.375341,51.018131
+Marche courte,1845,Phase 3,Dunkerque,2.380635,51.041302
+Marche courte,1906,Phase 3,Coudekerque-Branche,2.383795,51.025836
+Marche courte,2008,Phase 3,Dunkerque,2.387561,51.045792

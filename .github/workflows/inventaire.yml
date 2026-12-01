@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - inventaire.py
+      - scripts/inventaire.py
       - .github/workflows/inventaire.yml
 
 permissions:
@@ -29,7 +29,7 @@ jobs:
         run: python3 -m pip install --quiet --break-system-packages pandas pyarrow scipy pyproj
 
       - name: Inventaire des stations et grille de population
-        run: python3 inventaire.py
+        run: python3 scripts/inventaire.py
 
       - name: Enregistrer
         run: |
