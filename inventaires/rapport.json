@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01T11:24+00:00",
+ "date": "2026-12-01T12:31+00:00",
  "sources": {
   "france": {
    "flux_gbfs": 181,
@@ -174,18 +174,18 @@
     "realtime_data_outdated",
     "geometry"
    ],
-   "lignes": 5398,
+   "lignes": 5402,
    "sans_coordonnees": 0,
-   "stations": 5398
+   "stations": 5402
   },
   "suisse": {
    "fournisseurs_voiture": {
-    "2em_cars": "2EM Car Sharing",
     "share_birrer_ch": "Share Birrer AG",
-    "edrivecarsharing": "edrive carsharing AG",
     "mobility": "Mobility",
     "mybuxi_ch": "mybuxi",
-    "sponti": "Sponti-Car"
+    "sponti": "Sponti-Car",
+    "edrivecarsharing": "edrive carsharing AG",
+    "2em_cars": "2EM Car Sharing"
    },
    "stations": 5888,
    "stations_tous_modes": 12891
