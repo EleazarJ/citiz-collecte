@@ -66,6 +66,24 @@ Pour ajouter un réseau : ouvrir sa page sur [transport.data.gouv.fr](https://tr
 
 **Arrêter.** Actions → Collecte Citiz → « … » → *Disable workflow*.
 
+## Inventaire des stations (chaque lundi)
+
+Une seconde tâche, `inventaire.py`, dresse chaque semaine l'inventaire des stations d'autopartage publiées en données ouvertes, tous opérateurs confondus, et extrait la grille européenne de population autour de ces stations. Résultats dans `inventaires/` :
+
+| Fichier | Contenu |
+|---|---|
+| `stations_france.csv` | stations de tous les flux GBFS d'autopartage du point d'accès national (transport.data.gouv.fr) ; un flux est retenu si ses véhicules sont des voitures |
+| `stations_mobidata_bw.csv` | stations d'autopartage du Bade-Wurtemberg et des régions voisines (MobiData BW), plus `mobidata_bw_brut.csv` tel que publié |
+| `stations_suisse.csv` | stations des opérateurs de voitures de sharedmobility.ch (dont Mobility) |
+| `grille_1km.csv` | cellules de 1 km² du recensement européen 2021 situées à moins de 10 km d'une station : population, sexe, âge, actifs occupés, lieu de naissance, lieu de résidence un an avant |
+| `rapport.json` | sources interrogées, flux retenus ou écartés, erreurs, effectifs |
+
+Colonnes des fichiers de stations : `source, systeme, operateur, station_id, nom, lat, lon, capacite, voitures`.
+
+Sources et licences : transport.data.gouv.fr (Licence Ouverte 2.0 pour la plupart des flux) ; MobiData BW (Datenlizenz Deutschland – Namensnennung 2.0) ; sharedmobility.ch, Office fédéral de l'énergie (usage libre, source à citer) ; grille : © Union européenne, Eurostat/GISCO, recensement 2021.
+
+La tâche se lance aussi à chaque modification de `inventaire.py`, et à la main depuis l'onglet Actions (*Inventaire autopartage → Run workflow*).
+
 ## Lire les données (Python)
 
 ```python
