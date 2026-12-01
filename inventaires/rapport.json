@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01T11:02+00:00",
+ "date": "2026-12-01T11:24+00:00",
  "sources": {
   "france": {
    "flux_gbfs": 181,
@@ -174,18 +174,18 @@
     "realtime_data_outdated",
     "geometry"
    ],
-   "lignes": 5403,
+   "lignes": 5398,
    "sans_coordonnees": 0,
-   "stations": 5403
+   "stations": 5398
   },
   "suisse": {
    "fournisseurs_voiture": {
+    "2em_cars": "2EM Car Sharing",
     "share_birrer_ch": "Share Birrer AG",
+    "edrivecarsharing": "edrive carsharing AG",
     "mobility": "Mobility",
     "mybuxi_ch": "mybuxi",
-    "sponti": "Sponti-Car",
-    "edrivecarsharing": "edrive carsharing AG",
-    "2em_cars": "2EM Car Sharing"
+    "sponti": "Sponti-Car"
    },
    "stations": 5888,
    "stations_tous_modes": 12891
@@ -233,24 +233,17 @@
    "SAME",
    "CHG_IN",
    "CHG_OUT",
-   "T_CI",
-   "M_CI",
-   "F_CI",
-   "Y_LT15_CI",
-   "Y_1564_CI",
-   "Y_GE65_CI",
-   "EMP_CI",
-   "NAT_CI",
-   "EU_OTH_CI",
-   "OTH_CI",
-   "SAME_CI",
-   "CHG_IN_CI",
-   "CHG_OUT_CI",
    "LAND_SURFACE",
-   "POPULATED",
-   "geom"
+   "POPULATED"
   ],
   "identifiant": "GRD_ID",
-  "cellules": 224752
+  "zones_supplementaires": {
+   "Communauté urbaine de Dunkerque": [
+    51.02,
+    2.3,
+    25000
+   ]
+  },
+  "cellules": 225759
  }
 }
