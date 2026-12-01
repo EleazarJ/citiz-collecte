@@ -141,7 +141,7 @@ mobidata_bw,deer,deer,DER:Station:3007,Tübingen Brunnenstraße: Plus Line,48.52
 mobidata_bw,deer,deer,DER:Station:3070,Bretten: Bahnhof,49.03741951,8.69336805,,2
 mobidata_bw,deer,deer,DER:Station:3071,Wattenheim: Sportplatz,49.51974288,8.06019945,,1
 mobidata_bw,deer,deer,DER:Station:3136,Gemmrigheim: Am Holzplatz,49.02804424,9.15326726,,1
-mobidata_bw,deer,deer,DER:Station:3169,Marxzell: Schielberg,48.84022826,8.44902004,,0
+mobidata_bw,deer,deer,DER:Station:3169,Marxzell: Schielberg,48.84022826,8.44902004,,1
 mobidata_bw,deer,deer,DER:Station:3202,Besigheim-Ottmarsheim: Sportplatz,49.01510936,9.20707987,,0
 mobidata_bw,deer,deer,DER:Station:3235,Birkenfeld: Plus Line Kirchplatz,48.87129084,8.63639285,,2
 mobidata_bw,deer,deer,DER:Station:3236,Bad Wildbad: Plus Line Stadtwerke,48.75649524,8.55063564,,1
@@ -744,7 +744,7 @@ mobidata_bw,einfach_unterwegs,einfach_unterwegs,UEA:Station:682394937,Traunreut 
 mobidata_bw,einfach_unterwegs,einfach_unterwegs,UEA:Station:763826068,Übersee - Bahnhof,47.821895,12.487067,1,1
 mobidata_bw,einfach_unterwegs,einfach_unterwegs,UEA:Station:827751347,Seebruck - Rathaus,47.933108,12.475968,,1
 mobidata_bw,einfach_unterwegs,einfach_unterwegs,UEA:Station:901351820,Chieming - Rathaus,47.890788,12.536387,1,1
-mobidata_bw,einfach_unterwegs,einfach_unterwegs,UEA:Station:983009511,Marquarstein - Rathaus,47.758642,12.461752,1,1
+mobidata_bw,einfach_unterwegs,einfach_unterwegs,UEA:Station:983009511,Marquarstein - Rathaus,47.758642,12.461752,1,0
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1009887901,Oldenburg Hbf (Parkhaus ZOB),53.145185,8.223235,1,0
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1014084254,Köln Hbf (Parkplatz DB BahnPark P6),50.942163,6.960782,5,2
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1040568146,Kiel Hbf (Parkhaus CAP),54.314273,10.132352,1,1
@@ -760,7 +760,7 @@ mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1206481949,Man
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1222176008,Erfurt Hbf (Parkplatz DB BahnPark P1),50.974248,11.043888,2,1
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1224817801,Berlin Ostbahnhof (Tiefgarage DB BahnPark),52.50972,13.433102,3,1
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1229660052,Aachen Hbf (Parkhaus APAG),50.768095,6.088807,3,3
-mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1235341824,Nürnberg Tafelhof,49.445067,11.072523,4,2
+mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1235341824,Nürnberg Tafelhof,49.445067,11.072523,4,1
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1246991824,Karlsruhe Hbf (Parkplatz P6 am Hauptbahnhof),48.99256,8.406365,7,0
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1253351060,Braunschweig Hbf (Parkplatz DB BahnPark Nord P1),52.253471,10.540337,2,2
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1261826714,Würzburg Hbf (Parkplatz Mobipoint),49.801337,9.936971,3,3
@@ -782,18 +782,18 @@ mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1645585623,Kie
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:164846732,Fulda Hbf (Parkhaus Bahnhofsplatz),50.553839,9.683952,5,2
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1655675092,Köln Messe/Deutz Bhf (Parkplatz Ampido),50.941713,6.972301,5,3
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1693185073,Münster Hbf (Parkhaus Bremer Platz),51.957367,7.637225,4,4
-mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1725472086,Karlsruhe Hbf (DB Gebäude),48.991139,8.401727,3,0
+mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1725472086,Karlsruhe Hbf (DB Gebäude),48.991139,8.401727,3,1
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1881726905,Düsseldorf Hbf (Parkhaus DB BahnPark P3),51.219213,6.795298,4,3
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:188980708,Augsburg Hbf (Parkhaus BPA),48.364508,10.888251,5,0
-mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1890840288,Offenburg Hbf,48.477808,7.946426,2,1
+mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1890840288,Offenburg Hbf,48.477808,7.946426,2,2
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1899995931,Cottbus (DB Werk),51.754885,14.31575,1,1
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1919866378,Magdeburg Hbf (Parkplatz DB BahnPark P3),52.130154,11.624582,2,1
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1923297080,Osnabrück Hbf (Parkplatz DB BahnPark P2),52.274117,8.057596,2,1
-mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1926629136,Hamburg Hbf (Parkhaus am Hauptbahnhof),53.554943,10.008717,8,7
+mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1926629136,Hamburg Hbf (Parkhaus am Hauptbahnhof),53.554943,10.008717,8,6
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1927009652,Minden Bhf (Parkplatz DB BahnPark P3 am Gleis),52.290724,8.935801,2,2
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1936807684,Bochum Hbf (Parkplatz DB BahnPark P1),51.476987,7.220614,3,3
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1953469728,Ingolstadt Hbf (DB Parkplatz),48.74224,11.43754,2,0
-mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1993582499,Göttingen Hbf (Parkplatz DB BahnPark P4),51.537175,9.92736,2,1
+mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:1993582499,Göttingen Hbf (Parkplatz DB BahnPark P4),51.537175,9.92736,2,0
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:2063934653,Bielefeld Hbf (Parkhaus Apcoa),52.030583,8.532415,2,1
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:2075110757,Stuttgart Hbf (Tiefgarage DB BahnPark LBBW),48.78639,9.180868,8,3
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:2108146273,Hamm HBF (Parkplatz P3),51.677325,7.806175,2,1
@@ -815,7 +815,7 @@ mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:395239541,Cott
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:429265119,Hildesheim Hbf (Parkplatz DB BahnPark P3),52.158735,9.948988,1,0
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:439339336,Krefeld Hbf (Parkhaus P24/7),51.32727,6.573259,1,0
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:459206214,Offenbach Hbf (bei Bahnhofsgebäude),50.099748,8.760962,2,0
-mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:471493848,Duisburg Hbf (Parkhaus DB BahnPark P2 UCI),51.430748,6.777997,8,7
+mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:471493848,Duisburg Hbf (Parkhaus DB BahnPark P2 UCI),51.430748,6.777997,8,6
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:557176007,Rostock Hbf (Parkplatz InterCity),54.077918,12.13261,2,2
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:590926706,Berlin Pankow (DB Gebäude),52.572331,13.428088,2,0
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:642334898,Hamburg Altona (Parkhaus Apcoa),53.552943,9.935112,3,3
@@ -824,7 +824,7 @@ mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:661646253,Brem
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:71298285,Köln Mülheim S-Bhf,50.957318,7.011724,3,0
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:735315622,Dresden Hbf (Tiefgarage Wiener Platz),51.041449,13.731946,4,3
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:742655737,Lübeck Hbf (Steinrader Weg),53.868283,10.669833,3,2
-mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:797797612,Dortmund Hbf (Parkplatz DB BahnPark Nord P2),51.518516,7.451411,2,0
+mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:797797612,Dortmund Hbf (Parkplatz DB BahnPark Nord P2),51.518516,7.451411,2,1
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:86142190,Kaiserslautern Hbf (Parkhaus DB BahnPark P2 Park+Ride),49.435827,7.769485,2,1
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:862649984,Hannover Südstadt-Bult (Parkdeck DB Gebäude),52.360946,9.774453,2,0
 mobidata_bw,flinkster_carsharing,flinkster_carsharing,FLI:Station:969624083,Nürnberg Hbf (Parkplatz PRM),49.44722,11.088711,3,0
@@ -1188,7 +1188,7 @@ mobidata_bw,mikar,mikar,MIK:Station:5af0270f9455c300062b0eda,Mitterteich,49.9505
 mobidata_bw,mikar,mikar,MIK:Station:5b4d8eecf1cae70005bcae8c,Burgau,48.43252,10.404333,,0
 mobidata_bw,mikar,mikar,MIK:Station:5c4183c49bf0c40005e2c5e4,Diespeck,49.59463,10.63654,,1
 mobidata_bw,mikar,mikar,MIK:Station:5c754af0cf324c0005c65b5f,Brunnthal,48.007311,11.684555,,1
-mobidata_bw,mikar,mikar,MIK:Station:5cc7ffad44fb25000546b74a,Monheim am Rhein Rathaus,51.091648,6.888779,,2
+mobidata_bw,mikar,mikar,MIK:Station:5cc7ffad44fb25000546b74a,Monheim am Rhein Rathaus,51.091648,6.888779,,1
 mobidata_bw,mikar,mikar,MIK:Station:5cd53d13cdfe4d0005e88423,Monheim am Rhein Haus der Chancen,51.088617,6.897852,,4
 mobidata_bw,mikar,mikar,MIK:Station:5d0a29b1235b05000536085c,Selb ,50.169245,12.130396,,1
 mobidata_bw,mikar,mikar,MIK:Station:5d0a2cd1235b05000536089e,Marktredwitz Pendlerparkplatz A93,50.000111,12.080473,,1
@@ -1256,7 +1256,7 @@ mobidata_bw,mikar,mikar,MIK:Station:62260908bd42b75726e5a026,Wiesenfelden,49.041
 mobidata_bw,mikar,mikar,MIK:Station:6243f887050e9f9ee9e88578,Wunsiedel Rot-Kreuz-Str. ,50.038689,11.994044,,1
 mobidata_bw,mikar,mikar,MIK:Station:6244025b050e9f9ee9e8f5cf,Moosinning,48.275072,11.826691,,1
 mobidata_bw,mikar,mikar,MIK:Station:625699e6cb9a8226db8b84eb,Eching,48.499462,12.063073,,1
-mobidata_bw,mikar,mikar,MIK:Station:626fa9250b22c7ec1de084ac,Schillingsfürst,49.28393,10.263333,,0
+mobidata_bw,mikar,mikar,MIK:Station:626fa9250b22c7ec1de084ac,Schillingsfürst,49.28393,10.263333,,1
 mobidata_bw,mikar,mikar,MIK:Station:62737929be796776cc621d3d,Nabburg,49.447147,12.170881,,1
 mobidata_bw,mikar,mikar,MIK:Station:6295e3315e6ff82d1998fec0,Aiterhofen,48.842018,12.616089,,0
 mobidata_bw,mikar,mikar,MIK:Station:62d8ed42d0faa169039c2d01,Hollfeld,49.933546,11.294746,,0
@@ -1357,7 +1357,7 @@ mobidata_bw,mikar,mikar,MIK:Station:69b136ac16698b9528850294,Lindenberg,47.59786
 mobidata_bw,mikar,mikar,MIK:Station:69b2ae6dcaedcf033d61974f,Bischofsmais,48.918566,13.080879,,1
 mobidata_bw,mikar,mikar,MIK:Station:69b2b098caedcf033d61b084,Gauting,48.06834,11.37564,,1
 mobidata_bw,mikar,mikar,MIK:Station:69b2b6f501001cbbc6e7c34a,Eggenfelden,48.401035,12.763846,,1
-mobidata_bw,mikar,mikar,MIK:Station:69ba88299171b8ee05554e9d,AKTION: Plattling,48.795517,12.904355,,2
+mobidata_bw,mikar,mikar,MIK:Station:69ba88299171b8ee05554e9d,Plattling HQ,48.795517,12.904355,,2
 mobidata_bw,mikar,mikar,MIK:Station:69baabfb88e56f4895da2138,Oettingen,48.951507,10.601264,,1
 mobidata_bw,mikar,mikar,MIK:Station:69baad720255721eec9e5611,Nesse Apfelstädt,50.914443,10.911642,,1
 mobidata_bw,mikar,mikar,MIK:Station:69ea0bb01883c02ee2e80a2b,Eggstätt,47.927766,12.378202,,1
@@ -1372,9 +1372,9 @@ mobidata_bw,mikar,mikar,MIK:Station:6a3cfadc5417af8a579bc189,Straubing,48.882056
 mobidata_bw,mikar,mikar,MIK:Station:6a460e555fe98109affde5ec,Rommerskirchen,51.035862,6.696388,,0
 mobidata_bw,mikar,mikar,MIK:Station:6a4610395fe98109affdf8e2,Wört,49.031168,10.273147,,1
 mobidata_bw,mikar,mikar,MIK:Station:6a5dcac2eaaef1ece8a215a1,Altomünster,48.385831,11.254538,,1
-mobidata_bw,mikar,mikar,MIK:Station:6a69ed774a0030f6f3dad463,AKTION: Deggendorf elypso,48.820371,12.90966,,1
-mobidata_bw,mikar,mikar,MIK:Station:6a7998cfc0942b10866d2d2e,AKTION: Deggendorf Parkplatz Neusiedler Str. ,48.833705,12.943621,,0
-mobidata_bw,mikar,mikar,MIK:Station:6a799ad90bd6890db2b00cab,AKTION: Deggendorf Eisstadion,48.849799,12.953185,,2
+mobidata_bw,mikar,mikar,MIK:Station:6a69ed774a0030f6f3dad463,Deggendorf elypso,48.820371,12.90966,,1
+mobidata_bw,mikar,mikar,MIK:Station:6a7998cfc0942b10866d2d2e,Deggendorf Parkplatz Neusiedler Str. ,48.833705,12.943621,,0
+mobidata_bw,mikar,mikar,MIK:Station:6a799ad90bd6890db2b00cab,Deggendorf Eisstadion,48.849799,12.953185,,2
 mobidata_bw,mikar,mikar,MIK:Station:6a901650bdc25fb2e8a8e1e3,Harburg,48.788519,10.687579,,1
 mobidata_bw,mikar,mikar,MIK:Station:6a9017fda8f790aadfb7f6a8,Hengersberg,48.772951,13.050473,,0
 mobidata_bw,mikar,mikar,MIK:Station:6a90189ca25af2cbfaa551a9,Ohrdruf,50.820694,10.740682,,1
@@ -3624,7 +3624,7 @@ mobidata_bw,seefahrer_ecarsharing,seefahrer_ecarsharing,SEC:Station:1608758671,B
 mobidata_bw,seefahrer_ecarsharing,seefahrer_ecarsharing,SEC:Station:1695657724,Kirche Möggingen,47.76565,9.003076,1,0
 mobidata_bw,seefahrer_ecarsharing,seefahrer_ecarsharing,SEC:Station:636177565,Rathaus Böhringen,47.752821,8.935678,2,2
 mobidata_bw,seefahrer_ecarsharing,seefahrer_ecarsharing,SEC:Station:665005552,Messeplatz,47.74057,8.974411,2,0
-mobidata_bw,seefahrer_ecarsharing,seefahrer_ecarsharing,SEC:Station:786783456,Friedrich-Werber-Straße,47.736909,8.966182,2,1
+mobidata_bw,seefahrer_ecarsharing,seefahrer_ecarsharing,SEC:Station:786783456,Friedrich-Werber-Straße,47.736909,8.966182,2,0
 mobidata_bw,seefahrer_ecarsharing,seefahrer_ecarsharing,SEC:Station:818923125,Wertstoffhof Steißlingen,47.796415,8.928344,1,1
 mobidata_bw,share_birrer_ch,share_birrer_ch,SBA:Station:1096245052,Gemeindeverwaltung Oberkirch,47.15498852991903,8.115388154983522,,1
 mobidata_bw,share_birrer_ch,share_birrer_ch,SBA:Station:1220712638,Kirschgarten Schenkon,47.18046368752542,8.135528985067458,,1
@@ -4411,7 +4411,6 @@ mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29016584
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29017139,Hildastraße 3 (joecar),49.40376,8.68271,1,0
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29017489,Gugenmusweg 12 (joecar),49.42554,8.68084,1,0
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29019481,Dossenheimer Landstraße 6 (joecar),49.42786,8.68606,1,0
-mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29019968,Jakob-Trumpfheller-Straße 28 (joecar),49.50055,8.48616,1,0
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29021479,"Dallgarten 2, 4 (joecar)",49.43317,8.68472,1,0
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29021629,Kirchenstraße 7 (joecar),49.49278,8.45814,1,0
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29021812,Otto-Beck-Straße 27 (joecar),49.4823,8.48525,1,0
@@ -4449,9 +4448,7 @@ mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29030429
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29030741,Häusserstraße 7 (joecar),49.4055,8.69087,1,0
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29030929,Mozartstraße 8 (joecar),49.42208,8.68781,1,0
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29030991,Tattersallstraße 8-10 (joecar),49.48006,8.47188,1,0
-mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29031016,Mainstraße 11 (joecar),49.49829,8.48308,1,0
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29031056,M6 8 (joecar),49.48294,8.46968,1,0
-mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29031096,Käfertaler Straße 37 (joecar),49.49522,8.479,1,0
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29031147,Maybachstraße 10 (joecar),49.50463,8.47173,1,0
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29031151,Mainstraße 61 (joecar),49.49768,8.48766,1,0
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29031296,Andreas-Hofer-Weg 47 (joecar),49.42687,8.67839,1,0
@@ -4476,6 +4473,11 @@ mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29033802
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29033849,Eichendorffstraße 1 (joecar),49.38378,8.69084,1,0
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29033970,S1 16 (joecar),49.48987,8.46921,1,0
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29034263,Pfalzplatz 29 (joecar),49.46497,8.47192,1,0
+mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29034474,Lameystraße 11 (joecar),49.4869,8.47772,1,0
+mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29034566,Zeppelinstraße 180 (joecar),49.42802,8.68078,1,0
+mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29034814,Richard-Wagner-Straße 42 (joecar),49.4803,8.48224,1,0
+mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29035092,Heinz-Haber-Straße 2 (joecar),49.47394,8.4728,1,0
+mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:29035302,Turnerstraße 114c (joecar),49.38495,8.68913,1,0
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:30,"Rathaus, Heiliggeiststr.",49.412485,8.711678,1,1
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:31,Rheingoldstr. 3,49.45318,8.491187,1,1
 mobidata_bw,stadtmobil_rhein-neckar,stadtmobil_rhein-neckar,SMR:Station:3107,Philipp-Reis-Str.,49.395375,8.683717,2,2
@@ -4877,6 +4879,7 @@ mobidata_bw,stadtmobil_stuttgart,stadtmobil_stuttgart,SMT:Station:29032515,Johan
 mobidata_bw,stadtmobil_stuttgart,stadtmobil_stuttgart,SMT:Station:29032776,Strohberg 12 (Freefloating),48.763893,9.172272,1,0
 mobidata_bw,stadtmobil_stuttgart,stadtmobil_stuttgart,SMT:Station:29033659,Grimmstraße 3 (Freefloating),48.770035,9.14671,1,0
 mobidata_bw,stadtmobil_stuttgart,stadtmobil_stuttgart,SMT:Station:29033934,Böblinger Straße 34 (Freefloating),48.763737,9.16388,1,0
+mobidata_bw,stadtmobil_stuttgart,stadtmobil_stuttgart,SMT:Station:29035255,Hasenbergstraße 74 (Freefloating),48.777012,9.157319,1,0
 mobidata_bw,stadtmobil_stuttgart,stadtmobil_stuttgart,SMT:Station:2947,Seyfferstr. 103 A,48.775509,9.151852,1,1
 mobidata_bw,stadtmobil_stuttgart,stadtmobil_stuttgart,SMT:Station:2955,Parksiedlung,48.723797,9.272754,1,1
 mobidata_bw,stadtmobil_stuttgart,stadtmobil_stuttgart,SMT:Station:3096,Grabenäckerstraße,48.731381,9.253069,1,1
@@ -5071,7 +5074,7 @@ mobidata_bw,stadtwerk_tauberfranken,stadtwerk_tauberfranken,SWT:Station:12076137
 mobidata_bw,stadtwerk_tauberfranken,stadtwerk_tauberfranken,SWT:Station:152654983,Künzelsau | Hauptstraße,49.277437,9.688756,1,0
 mobidata_bw,stadtwerk_tauberfranken,stadtwerk_tauberfranken,SWT:Station:1709648500,Boxberg Rathaus,49.48083,9.640283,1,1
 mobidata_bw,stadtwerk_tauberfranken,stadtwerk_tauberfranken,SWT:Station:1717182075,Tauberbischofsheim | Sparkasse,49.622127,9.659643,1,1
-mobidata_bw,stadtwerk_tauberfranken,stadtwerk_tauberfranken,SWT:Station:1790509003,Lauda | Bahnhof | Carsharing,49.566549,9.708685,1,0
+mobidata_bw,stadtwerk_tauberfranken,stadtwerk_tauberfranken,SWT:Station:1790509003,Lauda | Bahnhof | Carsharing,49.566549,9.708685,1,1
 mobidata_bw,stadtwerk_tauberfranken,stadtwerk_tauberfranken,SWT:Station:1983569958,Külsheim | bei Events steht Fahrzeug im Lehnfeldweg,49.671493,9.523622,1,1
 mobidata_bw,stadtwerk_tauberfranken,stadtwerk_tauberfranken,SWT:Station:2088735959,Bad Mergentheim | Härterichstr.,49.493367,9.774319,1,1
 mobidata_bw,stadtwerk_tauberfranken,stadtwerk_tauberfranken,SWT:Station:217777015,Bad Mergentheim | Parkhaus Bahnhof,49.49323,9.769456,1,1

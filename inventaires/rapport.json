@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01T10:51+00:00",
+ "date": "2026-12-01T11:02+00:00",
  "sources": {
   "france": {
    "flux_gbfs": 181,
@@ -72,7 +72,7 @@
      "url": "https://data.grandlyon.com/files/rdata/lpa_mobilite.donnees/gbfs.json",
      "systeme": "citiz_en_autopartage_metropole_de_lyon",
      "stations": 200,
-     "voitures": 463
+     "voitures": 464
     },
     {
      "titre": "Autopartage Citiz Nantes Métropole",
@@ -174,9 +174,9 @@
     "realtime_data_outdated",
     "geometry"
    ],
-   "lignes": 5400,
+   "lignes": 5403,
    "sans_coordonnees": 0,
-   "stations": 5400
+   "stations": 5403
   },
   "suisse": {
    "fournisseurs_voiture": {
@@ -217,6 +217,40 @@
    "read.me"
   ],
   "erreurs": {},
-  "erreur": "aucun CSV dans l'archive"
+  "fichier": "ESTAT_Census_2021_V2.parquet",
+  "colonnes": [
+   "GRD_ID",
+   "T",
+   "M",
+   "F",
+   "Y_LT15",
+   "Y_1564",
+   "Y_GE65",
+   "EMP",
+   "NAT",
+   "EU_OTH",
+   "OTH",
+   "SAME",
+   "CHG_IN",
+   "CHG_OUT",
+   "T_CI",
+   "M_CI",
+   "F_CI",
+   "Y_LT15_CI",
+   "Y_1564_CI",
+   "Y_GE65_CI",
+   "EMP_CI",
+   "NAT_CI",
+   "EU_OTH_CI",
+   "OTH_CI",
+   "SAME_CI",
+   "CHG_IN_CI",
+   "CHG_OUT_CI",
+   "LAND_SURFACE",
+   "POPULATED",
+   "geom"
+  ],
+  "identifiant": "GRD_ID",
+  "cellules": 224752
  }
 }
