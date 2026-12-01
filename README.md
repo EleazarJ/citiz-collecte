@@ -84,6 +84,10 @@ Sources et licences : transport.data.gouv.fr (Licence Ouverte 2.0 pour la plupar
 
 La tâche se lance aussi à chaque modification de `inventaire.py`, et à la main depuis l'onglet Actions (*Inventaire autopartage → Run workflow*).
 
+## Analyses
+
+- [`analyses/offre_multi_villes.ipynb`](analyses/offre_multi_villes.ipynb) : premier modèle de l'offre. Où les opérateurs placent-ils leurs stations (France, Allemagne du Sud-Ouest, Suisse), quelle est l'intensité d'équipement des agglomérations françaises, et combien de stations attendre dans la Communauté urbaine de Dunkerque à l'aune des agglomérations comparables. Lit `inventaires/` et `analyses/donnees/` (contours des intercommunalités, réseau de référence du projet [autopartage-cud](https://github.com/EleazarJ/autopartage-cud)). Bibliothèques : pandas, geopandas, statsmodels, scikit-learn, scipy, pyproj, matplotlib.
+
 ## Lire les données (Python)
 
 ```python
