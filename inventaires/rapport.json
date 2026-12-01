@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-01T10:51+00:00",
+ "sources": {
+  "france": {
+   "flux_gbfs": 181,
+   "retenus": [
+    {
+     "titre": "Autopartage Citiz Angers Loire Métropole",
+     "url": "https://backend.citiz.fr/public/provider/7/gbfs/v3.0/gbfs.json",
+     "systeme": "citiz_angers",
+     "stations": 27,
+     "voitures": 39
+    },
+    {
+     "titre": "Autopartage Citiz Auvergne Rhône Alpes (AURA)",
+     "url": "https://backend.citiz.fr/public/provider/5/gbfs/3.0/gbfs.json",
+     "systeme": "citiz_auvergne_rhone_alpes",
+     "stations": 400,
+     "voitures": 545
+    },
+    {
+     "titre": "Autopartage Citiz Bourgogne Franche-Comté BFC",
+     "url": "https://backend.citiz.fr/public/provider/2/gbfs/3.0/gbfs.json",
+     "systeme": "citiz_bfc",
+     "stations": 60,
+     "voitures": 84
+    },
+    {
+     "titre": "Autopartage Citiz Développement",
+     "url": "https://backend.citiz.fr/public/provider/12/gbfs/3.0/gbfs.json",
+     "systeme": "citiz_developpement",
+     "stations": 62,
+     "voitures": 89
+    },
+    {
+     "titre": "Autopartage Citiz Gironde",
+     "url": "https://backend.citiz.fr/public/provider/4/gbfs/v3.0/gbfs.json",
+     "systeme": "citiz_gironde",
+     "stations": 103,
+     "voitures": 203
+    },
+    {
+     "titre": "Autopartage Citiz Grand Est",
+     "url": "https://backend.citiz.fr/public/provider/1/gbfs/v3.0/gbfs.json",
+     "systeme": "citiz_grand_est",
+     "stations": 290,
+     "voitures": 390
+    },
+    {
+     "titre": "Autopartage Citiz Grand Poitiers",
+     "url": "https://backend.citiz.fr/public/provider/9/gbfs/3.0/gbfs.json",
+     "systeme": "citiz_grand_poitiers",
+     "stations": 21,
+     "voitures": 24
+    },
+    {
+     "titre": "Autopartage Citiz Haut de France",
+     "url": "https://backend.citiz.fr/public/provider/16/gbfs/v3.0/gbfs.json",
+     "systeme": "citiz_hauts_de_france",
+     "stations": 82,
+     "voitures": 163
+    },
+    {
+     "titre": "Autopartage Citiz La Rochelle",
+     "url": "https://backend.citiz.fr/public/provider/18/gbfs/v3.0/gbfs.json",
+     "systeme": "citiz_la_rochelle",
+     "stations": 24,
+     "voitures": 29
+    },
+    {
+     "titre": "Autopartage Citiz Métropole de Lyon",
+     "url": "https://data.grandlyon.com/files/rdata/lpa_mobilite.donnees/gbfs.json",
+     "systeme": "citiz_en_autopartage_metropole_de_lyon",
+     "stations": 200,
+     "voitures": 463
+    },
+    {
+     "titre": "Autopartage Citiz Nantes Métropole",
+     "url": "https://backend.citiz.fr/public/provider/15/gbfs/v3.0/gbfs.json",
+     "systeme": "citiz_nantes",
+     "stations": 23,
+     "voitures": 31
+    },
+    {
+     "titre": "Autopartage Citiz Occitanie",
+     "url": "https://backend.citiz.fr/public/provider/8/gbfs/3.0/gbfs.json",
+     "systeme": "citiz_occitanie",
+     "stations": 142,
+     "voitures": 255
+    },
+    {
+     "titre": "Autopartage Citiz Pays Basque AUPA",
+     "url": "https://backend.citiz.fr/public/provider/20/gbfs/3.0/gbfs.json",
+     "systeme": "citiz_pays_basque_aupa",
+     "stations": 8,
+     "voitures": 10
+    },
+    {
+     "titre": "Autopartage Citiz Provence",
+     "url": "https://backend.citiz.fr/public/provider/6/gbfs/v3.0/gbfs.json",
+     "systeme": "citiz_provence",
+     "stations": 97,
+     "voitures": 190
+    },
+    {
+     "titre": "Autopartage Citiz Rennes Métropole",
+     "url": "https://backend.citiz.fr/public/provider/19/gbfs/v3.0/gbfs.json",
+     "systeme": "citiz_rennes_metropole",
+     "stations": 66,
+     "voitures": 186
+    },
+    {
+     "titre": "Autopartage Clem",
+     "url": "https://gbfs.clem.mobi/gbfs.json",
+     "systeme": "clem-france",
+     "stations": 408,
+     "voitures": null
+    },
+    {
+     "titre": "Autopartage Leo&Go Métropole de Lyon",
+     "url": "https://download.data.grandlyon.com/files/rdata/lag_leoandgo.disponibilite/gbfs.json",
+     "stations": 0,
+     "remarque": "sans stations (free-floating ?)"
+    },
+    {
+     "titre": "Autopartage Optymo Belfort",
+     "url": "https://data.optymo.fr/als/gbfs.json",
+     "systeme": "Optymo_Belfort_ALS",
+     "stations": 53,
+     "voitures": null
+    },
+    {
+     "titre": "Autopartage Rémi Région Centre-Val de loire",
+     "url": "https://gbfs.clem.mobi/remi/gbfs.json",
+     "systeme": "clem-france",
+     "stations": 57,
+     "voitures": null
+    }
+   ],
+   "ecartes_non_voiture": 141,
+   "erreurs": {
+    "Autopartage Getaround France": "TypeError: list indices must be integers or slices, not str",
+    "VLS AuxR_M le vélo Communauté d’agglomération de l’Auxerrois": "HTTPError: HTTP Error 500: Internal Server Error",
+    "VLS GraouLib' Eurométropole de Metz": "HTTPError: HTTP Error 500: Internal Server Error",
+    "VLS Vélam Amiens": "TypeError: list indices must be integers or slices, not str",
+    "VLS Vélo'Baie Saint-Brieuc": "URLError: <urlopen error timed out>",
+    "VLS VéloMoove Bassin de Pompey": "TypeError: list indices must be integers or slices, not str",
+    "VLS Yélo CA La Rochelle": "HTTPError: HTTP Error 404: Not Found",
+    "Vélos et trottinettes Dott CA Saint Germain Boucles de Seine (CASGBS)": "HTTPError: HTTP Error 404: Not Found",
+    "Vélos et trottinettes Dott Communauté Urbaine Grand Paris Seine & Oise (GPSEO)": "HTTPError: HTTP Error 404: Not Found",
+    "Vélos et trottinettes Dott France": "HTTPError: HTTP Error 404: Not Found",
+    "Vélos et trottinettes Dott Saint-Quentin-en-Yvelines": "HTTPError: HTTP Error 404: Not Found"
+   },
+   "stations": 2123
+  },
+  "mobidata_bw": {
+   "colonnes": [
+    "FID",
+    "feed_id",
+    "station_id",
+    "name",
+    "official_region_code",
+    "capacity",
+    "is_virtual_station",
+    "num_cars_available",
+    "num_bicycles_available",
+    "num_scooters_available",
+    "num_cargo_bicycles_available",
+    "num_mopeds_available",
+    "rental_uris_android",
+    "rental_uris_ios",
+    "rental_uris_web",
+    "last_reported",
+    "realtime_data_outdated",
+    "geometry"
+   ],
+   "lignes": 5400,
+   "sans_coordonnees": 0,
+   "stations": 5400
+  },
+  "suisse": {
+   "fournisseurs_voiture": {
+    "share_birrer_ch": "Share Birrer AG",
+    "mobility": "Mobility",
+    "mybuxi_ch": "mybuxi",
+    "sponti": "Sponti-Car",
+    "edrivecarsharing": "edrive carsharing AG",
+    "2em_cars": "2EM Car Sharing"
+   },
+   "stations": 5888,
+   "stations_tous_modes": 12891
+  }
+ },
+ "grille": {
+  "source": "https://gisco-services.ec.europa.eu/census/2021/Eurostat_Census-GRID_2021_V2.2.zip",
+  "membres": [
+   "ESTAT_Census_2021_V2.csv.zip",
+   "ESTAT_Census_2021_V2.gpkg",
+   "ESTAT_Census_2021_V2.parquet",
+   "ESTAT_Census_2021_V2_SDMX_Metadata.zip",
+   "ESTAT_OBS-VALUE-CHG_IN_2021_V2.tiff",
+   "ESTAT_OBS-VALUE-CHG_OUT_2021_V2.tiff",
+   "ESTAT_OBS-VALUE-CONFIDENTIAL_2021_V2.tiff",
+   "ESTAT_OBS-VALUE-EMP_2021_V2.tiff",
+   "ESTAT_OBS-VALUE-EU_OTH_2021_V2.tiff",
+   "ESTAT_OBS-VALUE-F_2021_V2.tiff",
+   "ESTAT_OBS-VALUE-LANDSURFACE_2021_V2.tiff",
+   "ESTAT_OBS-VALUE-M_2021_V2.tiff",
+   "ESTAT_OBS-VALUE-NAT_2021_V2.tiff",
+   "ESTAT_OBS-VALUE-OTH_2021_V2.tiff",
+   "ESTAT_OBS-VALUE-POPULATED_2021_V2.tiff",
+   "ESTAT_OBS-VALUE-SAME_2021_V2.tiff",
+   "ESTAT_OBS-VALUE-T_2021_V2.tiff",
+   "ESTAT_OBS-VALUE-Y_1564_2021_V2.tiff",
+   "ESTAT_OBS-VALUE-Y_GE65_2021_V2.tiff",
+   "ESTAT_OBS-VALUE-Y_LT15_2021_V2.tiff",
+   "read.me"
+  ],
+  "erreurs": {},
+  "erreur": "aucun CSV dans l'archive"
+ }
+}
