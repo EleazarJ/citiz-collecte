@@ -35,6 +35,10 @@ SHAREDMOBILITY = os.environ.get("SHAREDMOBILITY", "https://sharedmobility.ch")
 GRILLES = os.environ.get("GRILLES", "https://gisco-services.ec.europa.eu/census/2021/Eurostat_Census-GRID_2021_V2.2.zip "
                                     "https://gisco-services.ec.europa.eu/census/2021/Eurostat_Census-GRID_2021_V2-0.zip").split()
 RAYON_GRILLE = 10_000          # m
+# Territoires sans station à couvrir aussi par la grille (lat, lon, rayon en m) : territoires étudiés
+ZONES_SUPPLEMENTAIRES = {
+    "Communauté urbaine de Dunkerque": (51.02, 2.30, 25_000),
+}
 DEPOT = os.environ.get("GITHUB_REPOSITORY", "")
 ENTETES = {"User-Agent": f"inventaire-autopartage/1.0 (etude personnelle; github.com/{DEPOT})"}
 COLONNES = ["source", "systeme", "operateur", "station_id", "nom", "lat", "lon", "capacite", "voitures"]
@@ -198,6 +202,7 @@ def suisse():
 # ------------------------------------------------------------ Grille 2021
 def grille(points):
     """Cellules de la grille 1 km² (recensement 2021) à moins de RAYON_GRILLE m d'une station."""
+    import numpy as np
     import pandas as pd
     from pyproj import Transformer
     from scipy.spatial import cKDTree
@@ -205,6 +210,10 @@ def grille(points):
     vers_laea = Transformer.from_crs(4326, 3035, always_xy=True)
     x, y = vers_laea.transform([p[1] for p in points], [p[0] for p in points])
     arbre = cKDTree(list(zip(x, y)))
+    zones = []
+    for nom, (lat, lon, rayon) in ZONES_SUPPLEMENTAIRES.items():
+        zx, zy = vers_laea.transform(lon, lat)
+        zones.append((zx, zy, rayon))
     contenu, source, erreurs = None, None, {}
     for url in GRILLES:
         try:
@@ -252,8 +261,12 @@ def grille(points):
                                   distance_upper_bound=RAYON_GRILLE)
         proches = valides.copy()
         proches[valides] = distance <= RAYON_GRILLE
+        cx, cy = (xy[1] + 500).to_numpy(), (xy[0] + 500).to_numpy()
+        for zx, zy, rayon in zones:
+            proches |= valides & (np.hypot(cx - zx, cy - zy) <= rayon)
         gardees.append(morceau.loc[proches, colonnes])
-    rapport["grille"] = {**info, "colonnes": colonnes, "identifiant": ident}
+    rapport["grille"] = {**info, "colonnes": colonnes, "identifiant": ident,
+                          "zones_supplementaires": ZONES_SUPPLEMENTAIRES}
     if gardees:
         resultat = pd.concat(gardees).sort_values(ident)
         resultat.to_csv(SORTIE / "grille_1km.csv", index=False)
