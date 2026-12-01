@@ -59,7 +59,12 @@ def lire(url, **kw):
 def flux_gbfs(url):
     """Adresses des fichiers d'un système GBFS (2.x par langue, ou 3.0)."""
     data = lire(url)["data"]
-    feeds = data["feeds"] if "feeds" in data else next(iter(data.values()))["feeds"]
+    if isinstance(data, list):
+        feeds = data
+    elif "feeds" in data:
+        feeds = data["feeds"]
+    else:
+        feeds = next(iter(data.values()))["feeds"]
     return {f["name"]: f["url"] for f in feeds}
 
 
@@ -212,28 +217,45 @@ def grille(points):
         return
     archive = zipfile.ZipFile(io.BytesIO(contenu))
     membres = archive.namelist()
-    csvs = sorted((m for m in membres if m.lower().endswith(".csv")), key=lambda m: -archive.getinfo(m).file_size)
     info = {"source": source, "membres": membres[:50], "erreurs": erreurs}
-    if not csvs:
-        rapport["grille"] = {**info, "erreur": "aucun CSV dans l'archive"}
-        return
-    gardees, colonnes = [], None
-    with archive.open(csvs[0]) as f:
-        for morceau in pd.read_csv(f, chunksize=500_000, low_memory=False):
-            colonnes = list(morceau.columns)
-            ident = next((c for c in morceau.columns if c.upper() in ("GRD_ID", "GRD_NEWID", "GRID_ID")), None)
-            if ident is None:
-                break
-            xy = morceau[ident].astype(str).str.extract(r"N(\d+)E(\d+)").astype(float)
-            valides = xy.notna().all(axis=1).to_numpy()
-            distance, _ = arbre.query(list(zip(xy.loc[valides, 1] + 500, xy.loc[valides, 0] + 500)),
-                                      distance_upper_bound=RAYON_GRILLE)
-            proches = valides.copy()
-            proches[valides] = distance <= RAYON_GRILLE
-            gardees.append(morceau.loc[proches])
-    rapport["grille"] = {**info, "fichier": csvs[0], "colonnes": colonnes}
+
+    def morceaux():
+        """La grille par blocs de lignes : Parquet si présent, sinon CSV (éventuellement zippé dans l'archive)."""
+        parquets = [m for m in membres if m.lower().endswith(".parquet")]
+        if parquets:
+            info["fichier"] = parquets[0]
+            yield pd.read_parquet(io.BytesIO(archive.read(parquets[0])))
+            return
+        csvs = [m for m in membres if m.lower().endswith(".csv")]
+        zips = [m for m in membres if m.lower().endswith(".csv.zip")]
+        if csvs:
+            info["fichier"] = csvs[0]
+            flux = archive.open(csvs[0])
+        elif zips:
+            interne = zipfile.ZipFile(io.BytesIO(archive.read(zips[0])))
+            nom = next(m for m in interne.namelist() if m.lower().endswith(".csv"))
+            info["fichier"] = f"{zips[0]}/{nom}"
+            flux = interne.open(nom)
+        else:
+            raise ValueError("ni Parquet ni CSV dans l'archive")
+        yield from pd.read_csv(flux, chunksize=500_000, low_memory=False)
+
+    gardees, colonnes, ident = [], None, None
+    for morceau in morceaux():
+        colonnes = [c for c in morceau.columns if c != "geometry"]
+        ident = next((c for c in morceau.columns if c.upper() in ("GRD_ID", "GRD_NEWID", "GRID_ID")), None)
+        if ident is None:
+            break
+        xy = morceau[ident].astype(str).str.extract(r"N(\d+)E(\d+)").astype(float)
+        valides = xy.notna().all(axis=1).to_numpy()
+        distance, _ = arbre.query(list(zip(xy.loc[valides, 1] + 500, xy.loc[valides, 0] + 500)),
+                                  distance_upper_bound=RAYON_GRILLE)
+        proches = valides.copy()
+        proches[valides] = distance <= RAYON_GRILLE
+        gardees.append(morceau.loc[proches, colonnes])
+    rapport["grille"] = {**info, "colonnes": colonnes, "identifiant": ident}
     if gardees:
-        resultat = pd.concat(gardees).sort_values(next(c for c in colonnes if c.upper() in ("GRD_ID", "GRD_NEWID", "GRID_ID")))
+        resultat = pd.concat(gardees).sort_values(ident)
         resultat.to_csv(SORTIE / "grille_1km.csv", index=False)
         rapport["grille"]["cellules"] = len(resultat)
 
