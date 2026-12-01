@@ -251,7 +251,8 @@ def grille(points):
 
     gardees, colonnes, ident = [], None, None
     for morceau in morceaux():
-        colonnes = [c for c in morceau.columns if c != "geometry"]
+        # sans la géométrie (reconstructible depuis GRD_ID) ni les indicateurs de confidentialité (*_CI)
+        colonnes = [c for c in morceau.columns if c not in ("geometry", "geom") and not c.endswith("_CI")]
         ident = next((c for c in morceau.columns if c.upper() in ("GRD_ID", "GRD_NEWID", "GRID_ID")), None)
         if ident is None:
             break
