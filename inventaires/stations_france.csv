@@ -89,7 +89,7 @@ france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1008,Parking Sirand,45.29578
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1010,CEA - OXFORD ,45.2073516845703,5.69858980178833,7,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1011,Louis le Cardonnel (13) /!\ Station déportée au parking P+R Vallier Catane - NIVEAU 6,45.180585,5.705445,3,2
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1012,École Saint François La Salle - Jean Jaures,45.66912841796875,6.38990592956543,2,1
-france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1013,Victor Hugo - Lamartine,45.1881217956543,5.724667072296143,5,
+france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1013,Victor Hugo - Lamartine,45.1881217956543,5.724667072296143,5,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1014,Dupanloup,45.903629302978516,6.1333699226379395,3,2
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1015,Meythet-Hôtel de Ville,45.91578674316406,6.092559814453125,2,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1016,Docteur Hermite,45.1817626953125,5.708475112915039,2,1
@@ -104,12 +104,12 @@ france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1029,CEA - Avenue des Martyr
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1030,Le Prisme - Parking P+R,45.16481399536133,5.691401958465576,2,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1031,Granier Béalières (37),45.21110153198242,5.78668212890625,4,3
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1032,La Bruyère (66),45.16657257080078,5.73121976852417,2,1
-france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1033,SNCF Gare de Grenoble - Louis Weil /!\ Station déportée au parking du Palais de Justice - NIVEAU 10 et 11,45.193259,5.711755,5,3
+france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1033,SNCF Gare de Grenoble - Louis Weil,45.191814,5.713243,5,3
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1034,Quais de France (48),45.193424224853516,5.720718860626221,5,4
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1035,Régiment du génie /!\ Station déportée au parking P+R Vallier Catane - NIVEAU 6,45.180532,5.704591,5,4
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1036,Square des fusillés,45.18811,5.704885,7,5
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1037,Irvoy (5) /!\ station déportée au parking P+R  Vallier Catane - NIVEAU 6,45.18076897513769,5.704959044728092,7,4
-france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1038,André Argouges /!\ station déportée au Parking du Stade des Alpes - Palais des Sports,45.18832386441148,5.7411743090600575,2,2
+france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1038,André Argouges,45.17779,5.744195,2,2
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1040,Alliés (66)  ,45.171668,5.724754,3,2
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1041,Marval (2),45.18479537963867,5.720832824707031,3,2
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1042,Bd Clémenceau (65) /!\ station déportée au Parking du Stade des Alpes - Palais des Sports,45.18831535777283,5.741235999864982,2,1
@@ -121,7 +121,7 @@ france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1051,Karben - Parking P+R,45
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1052,Mairie de Ferney-Voltaire,46.2557954,6.1077925,3,2
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1053,Henri Barbusse (16) [Station électrique],45.15702438354492,5.736069202423096,2,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1054,Grand Sablon [station électrique],45.19974136352539,5.750401020050049,2,1
-france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1056,Vaucanson [Station électrique],45.18805694580078,5.727797985076904,2,
+france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1056,Vaucanson [Station électrique],45.18805694580078,5.727797985076904,2,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1057,Malraux-CCI ,45.185448,5.729642,1,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1058,Crêt de roc [Station électrique],45.44343948364258,4.390779972076416,2,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1060,Hôpital,45.697486877441406,5.906736850738525,2,2
@@ -162,7 +162,7 @@ france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1211,SNCF Gare de Voiron [St
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1212,Pringy - Pré Billy [Station électrique] ,45.941692,6.122529,1,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1213,Mairie de Jacob-Bellecombette,45.555338,5.9119903,1,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1214,Asiaticus (22),45.520557,4.870002,4,2
-france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1245,Mairie Poisat [Station électrique],45.15894317626953,5.759376049041748,0,1
+france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1245,Mairie Poisat [Station électrique],45.15894317626953,5.759376049041748,0,
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1246,Louis Néel,45.217636,5.808716,3,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1247,Plan-de-Ville,45.34314727783203,5.814146041870117,4,2
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1266,La monta ,45.237999,5.688417,1,1
@@ -247,9 +247,9 @@ france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1942,Place Delay d'Agier,45.
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1947,Parking relais P+R,45.206499,5.7666251,10,2
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1950,Villa Thermale [station électrique],45.6897232,5.9161813,1,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1951,Novel,45.918146,6.134262,2,1
-france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1952,Park Gam PALAIS DES SPORTS,45.18839569819835,5.7411166415684995,10,4
+france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1952,Vaucanson - banque,45.18816,5.727656,10,2
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1953,Rue Pasteur,44.9286,4.892934,1,1
-france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1954,P+R PLAINE DES SPORTS,45.18815,5.783655,3,1
+france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1954,P+R PLAINE DES SPORTS,45.18815,5.783655,3,
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1955,Henri FABRE - Grésivaudan,45.27486,5.896491,3,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1959,Châteauvert,44.920085,4.899369,1,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,1962,Lans en Vercors - parking du CAIRN,45.127446,5.591568,0,1
@@ -280,7 +280,7 @@ france,citiz_auvergne_rhone_alpes,Alpes Autopartage,737,Belgrade,45.191852569580
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,738,SNCF Gare de Grenoble - Schuman /!\ Station déportée au parking du Palais de Justice - ETAGE 10 et 11,45.193063,5.71187,3,3
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,739,Premol,45.163963317871094,5.7281928062438965,2,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,740,Espace Brun - Biscuiterie,45.185035705566406,5.750250816345215,2,1
-france,citiz_auvergne_rhone_alpes,Alpes Autopartage,741,SNCF Gare de Grenoble - Parvis /!\ Station déportée au parking du Palais de Justice - NIVEAU 10 et 11,45.193312,5.71187,5,4
+france,citiz_auvergne_rhone_alpes,Alpes Autopartage,741,SNCF Gare de Grenoble - Parvis ,45.192226,5.715628,5,4
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,742,Marval (1),45.18452072143555,5.720987796783447,3,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,743,Fontainades,45.189178466796875,5.698843955993652,2,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,744,Lavalette - Musée ,45.193928,5.731908,7,7
@@ -288,7 +288,7 @@ france,citiz_auvergne_rhone_alpes,Alpes Autopartage,745,Pierre Semard,45.1930198
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,746,Calmette,45.18077850341797,5.706614017486572,3,
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,747,Vaucanson Parking,45.188392639160156,5.727851867675781,1,
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,748,St Bruno,45.1861457824707,5.713963985443115,2,2
-france,citiz_auvergne_rhone_alpes,Alpes Autopartage,749,Echirolles Cinéma,45.14796829223633,5.718113899230957,2,1
+france,citiz_auvergne_rhone_alpes,Alpes Autopartage,749,Echirolles Cinéma,45.14796829223633,5.718113899230957,2,
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,750,Hebert ,45.189976,5.735363,3,3
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,751,CPAM Liberation (90),45.17131042480469,5.7132039070129395,1,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,752,Sainte Claire,45.89882278442383,6.122069835662842,2,1
@@ -332,7 +332,7 @@ france,citiz_auvergne_rhone_alpes,Alpes Autopartage,797,Jeanne d'arc,45.18184661
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,800,Prés Riants,45.694454193115234,5.910085201263428,2,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,801,Jaurès - Covet,45.56692886352539,5.915060997009277,2,2
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,802,Carrefour de la Trousse,45.572078704833984,5.959740161895752,3,2
-france,citiz_auvergne_rhone_alpes,Alpes Autopartage,803,Agence Citiz ,45.188011,5.719851,2,2
+france,citiz_auvergne_rhone_alpes,Alpes Autopartage,803,Agence Citiz ,45.18793,5.719545,2,2
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,804,Villard de Lans,45.07051086425781,5.554580211639404,2,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,805,Lans en Vercors - Office du Tourisme,45.129696,5.583408,2,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,807,Malraux CCI [Station électrique],45.185605,5.729458,2,1
@@ -434,7 +434,7 @@ france,citiz_auvergne_rhone_alpes,Alpes Autopartage,911,Grand Pré,45.1722984313
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,912,Maconnais Hauts de Chambéry,45.59311294555664,5.918089866638184,2,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,913,Place du Vercors,44.81676483154297,5.747974872589111,2,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,915,Mairie du Veyrier,45.88153787143158,6.178248879700914,2,1
-france,citiz_auvergne_rhone_alpes,Alpes Autopartage,916,Arpège  [station électrique],45.67439651489258,6.391451835632324,2,1
+france,citiz_auvergne_rhone_alpes,Alpes Autopartage,916,"Arpège  [station électrique]  Perte de câble= 279,99 Facturés",45.67439651489258,6.391451835632324,2,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,917,SNCF Gare de Rumilly,45.863525,5.947626,2,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,918,République Pôle Emploi,45.12272262573242,5.697378158569336,2,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,919,SNCF Gare de Gières,45.18506622314453,5.785429954528809,2,1
@@ -444,7 +444,6 @@ france,citiz_auvergne_rhone_alpes,Alpes Autopartage,922,SNCF Gare de Goncelin,45
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,923,Boigne,45.588470458984375,5.882865905761719,2,
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,933,SNCF Gare d'Aix-les-Bains - Wilson,45.6862678527832,5.910041809082031,2,2
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,934,Mairie de Sassenage,45.20670700073242,5.662520885467529,2,1
-france,citiz_auvergne_rhone_alpes,Alpes Autopartage,935,Vaucanson - Banque,45.18864822387695,5.728724002838135,4,
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,936,L'Etoile - SNCF,45.1374626159668,5.702258110046387,3,2
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,939,Parc du Pilat 2 rue Benay,45.41902542114258,4.666982173919678,2,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,940,CEA Marie-Louise Paris [Station électrique],45.2022532,5.7047082,2,1
@@ -454,8 +453,8 @@ france,citiz_auvergne_rhone_alpes,Alpes Autopartage,943,Gymnase Colette Besson,4
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,944,Marceau (15) ,45.183314,5.721657,3,2
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,945,Thiers (42) /!\ Station déportée vers le parking P+R Vallier Catane - NIVEAU 6,45.180732,5.704487,2,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,946,Libération (66) /!\ Station déportée au parking P+R Vallier Catane - NIVEAU 6,45.180469,5.705239,2,1
-france,citiz_auvergne_rhone_alpes,Alpes Autopartage,947,SNCF Gare d'Albertville [station électrique],45.672489166259766,6.383090019226074,2,1
-france,citiz_auvergne_rhone_alpes,Alpes Autopartage,954,Verdun - Préfecture /!\ Station déportée au Parking du Stade des Alpes - Palais des Sports,45.18836105317345,5.741139356279145,3,2
+france,citiz_auvergne_rhone_alpes,Alpes Autopartage,947,"SNCF Gare d'Albertville [station électrique]  Perte de câble= 279,99 Facturés",45.672489166259766,6.383090019226074,2,1
+france,citiz_auvergne_rhone_alpes,Alpes Autopartage,954,Verdun - Préfecture,45.189057,5.733028,3,3
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,966,Malakoff,45.188968658447266,5.738432884216309,2,1
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,967,Grand Annecy parking [Station électrique],45.911109924316406,6.115499973297119,2,2
 france,citiz_auvergne_rhone_alpes,Alpes Autopartage,968,Jourdies [station électrique],46.07297134399414,6.377273082733154,2,1
@@ -590,6 +589,7 @@ france,citiz_developpement,Citiz Développement,45,Cathédrale-Sicard,47.3945274
 france,citiz_developpement,Citiz Développement,46,Gare,47.390403747558594,0.6944929957389832,2,2
 france,citiz_developpement,Citiz Développement,47,Jean Jaurès (16 bd Beranger),47.38991165161133,0.6871880292892456,2,2
 france,citiz_developpement,Citiz Développement,48,Michelet (place),47.38682556152344,0.6912750005722046,3,2
+france,citiz_developpement,Citiz Développement,49,ZZ_LIVRAISON NE PAS RESERVER,90,180,5,1
 france,citiz_developpement,Citiz Développement,50,Velpeau,47.38774490356445,0.7022020220756531,2,2
 france,citiz_developpement,Citiz Développement,51,Mairie,48.86116,2.443582,3,2
 france,citiz_developpement,Citiz Développement,52,République,48.85319519042969,2.423048973083496,2,1
@@ -613,7 +613,7 @@ france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1123,Lyon 5ème - J
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1124,Lyon 5ème - Charcot-Castors,45.7546882629395,4.80659818649292,2,2
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1125,Lyon 1er - Bon Pasteur,45.7725257873535,4.83108806610107,2,2
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1126,Lyon 1er - Chartreux,45.772216796875,4.82263803482056,3,3
-france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1127,Lyon 1er - Crimée,45.7734527587891,4.82815217971802,2,
+france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1127,Lyon 1er - Crimée,45.7734527587891,4.82815217971802,2,1
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1128,Lyon 1er - Pierre Dupont - Poudrière,45.7698593139648,4.81722688674927,2,2
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1129,Lyon 1er - Place Rouville,45.7696266174316,4.82601404190063,3,3
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1130,Lyon 1er - Quai St Vincent - Martinière,45.76824447041419,4.82714574134672,2,2
@@ -654,10 +654,10 @@ france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1167,Lyon 9ème - S
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1171,Lyon 2ème - Place Bellecour (fermée temporairement),45.7573204040527,4.82868337631226,3,
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1172,Lyon 2ème - Franklin,45.7517547607422,4.83093595504761,3,3
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1173,Lyon 2ème - Claudius Collonge,45.7479438781738,4.82084894180298,1,1
-france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1174,Villeurbanne - La Soie,45.7612380981445,4.91832971572876,2,2
+france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1174,Villeurbanne - La Soie,45.7612380981445,4.91832971572876,2,1
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1175,Villeurbanne - Gare de Villeurbanne,45.7558670043945,4.89086198806763,2,2
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1176,Villeurbanne - Tonkin Nord,45.7788314819336,4.86510181427002,2,2
-france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1177,Villeurbanne - Tolstoi-Papillon,45.7613220214844,4.88301420211792,3,2
+france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1177,Villeurbanne - Tolstoi-Papillon,45.7613220214844,4.88301420211792,3,3
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1178,Villeurbanne - Salengro,45.7766189575195,4.87301158905029,2,2
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1179,Villeurbanne - Totem,45.7648506164551,4.87397289276123,3,3
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1180,Saint-Genis-les-Ollières,45.7571258544922,4.72653341293335,1,1
@@ -666,7 +666,7 @@ france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1182,Lyon 4ème - D
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1183,Lyon 8ème - Jet d'Eau,45.7399864196777,4.85940170288086,3,3
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1215,Lyon 7ème - Parking LPA Tony Garnier,45.7294037755253,4.822984540817,2,2
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1220,Rillieux - Ville Nouvelle,45.8186711697248,4.90485922584167,2,2
-france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1700,Lyon 3ème - Parking LPA P1 Béraudier,45.7595338787898,4.85854527084181,11,11
+france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,1700,Lyon 3ème - Parking LPA P1 Béraudier,45.7595338787898,4.85854527084181,11,9
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,355,Lyon 1er - Parking LPA Terreaux,45.767276763916,4.83393287658691,12,11
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,356,Lyon 3ème - Part-Dieu Lac,45.757495880127,4.85519981384277,4,4
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,357,Lyon 4ème - Parking LPA Gros Caillou,45.7747077941895,4.83358192443848,8,6
@@ -684,10 +684,10 @@ france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,368,Lyon 1er - Park
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,369,Lyon 2ème - Parking LPA Saint-Antoine,45.7639503479004,4.83191013336182,11,9
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,370,Lyon 3ème - Saxe-Servient,45.760899621382514,4.845887563621039,4,4
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,371,Lyon 7ème - Jean Macé,45.7434506709041,4.84151433435541,5,5
-france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,372,Lyon 2ème - Charlemagne,45.7456398010254,4.82371807098389,3,1
+france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,372,Lyon 2ème - Charlemagne,45.7456398010254,4.82371807098389,3,
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,373,Lyon 5ème - Point du jour,45.7564750456419,4.79676027192161,3,3
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,374,Lyon 9ème - Valmy,45.7749137878418,4.8053240776062,3,2
-france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,375,Lyon 9ème - Gare de Vaise,45.7798652648926,4.80481290817261,3,2
+france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,375,Lyon 9ème - Gare de Vaise,45.7798652648926,4.80481290817261,3,3
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,376,Lyon 9ème - Gorge de Loup,45.768009185791,4.8042049407959,2,2
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,377,Villeurbanne - Charpennes,45.7708053588867,4.86436080932617,3,3
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,378,Lyon 8ème - Bachut - Santy,45.734977722168,4.87047100067139,4,3
@@ -696,14 +696,14 @@ france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,380,Lyon 1er - Plac
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,381,Lyon 6ème - Brotteaux,45.766975402832,4.85894823074341,3,3
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,382,Lyon 5ème - Saint Just,45.7575149536133,4.8154149055481,2,2
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,383,Lyon 8ème - Ambroise Courtois,45.7452087402344,4.87101793289185,2,2
-france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,384,Villeurbanne - Maisons Neuves,45.7564010620117,4.87835502624512,3,3
+france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,384,Villeurbanne - Maisons Neuves,45.7564010620117,4.87835502624512,3,2
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,385,Bron - Centre,45.73298970162765,4.90842199325562,2,2
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,388,Lyon 3ème - Albert Thomas,45.7485566323811,4.86350572342669,4,4
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,389,Lyon 3ème - Saxe-Gambetta,45.7542894669573,4.84779357103675,3,
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,390,Tassin - Centre,45.7616157531738,4.77861595153809,2,2
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,391,Villeurbanne - La Doua,45.7817192077637,4.87283515930176,1,1
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,392,Oullins - Médiathèque,45.7169761657715,4.81219387054443,2,2
-france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,394,Lyon 2ème - Parking LPA Marché Gare,45.7419013977051,4.82317018508911,8,7
+france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,394,Lyon 2ème - Parking LPA Marché Gare,45.7419013977051,4.82317018508911,8,8
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,396,Lyon 2ème - Gailleton,45.7521018981934,4.83313608169556,2,2
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,397,Lyon 6ème - Lycée du Parc,45.7717361450195,4.85483598709106,2,2
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,398,Lyon 6ème - Saxe Lafayette (fermée temporairement),45.7647590637207,4.84481382369995,1,
@@ -711,7 +711,7 @@ france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,399,Lyon 6ème - Cr
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,400,Lyon 6ème - Lyautey - Foch,45.7693290710449,4.84176111221313,3,3
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,401,Lyon 7ème - Rue de l'Université,45.7509595705111,4.83850384931658,3,3
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,402,Lyon 7ème - Place Saint Louis,45.7493209838867,4.84754705429077,3,3
-france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,404,Lyon 7ème - Stade de Gerland,45.7278480529785,4.83145523071289,2,1
+france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,404,Lyon 7ème - Stade de Gerland,45.7278480529785,4.83145523071289,2,2
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,405,Lyon 8ème - Grand Trou,45.7341349707857,4.85363416838877,2,2
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,406,Lyon 8ème - Grange-Blanche,45.7421989440918,4.87780809402466,4,3
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,407,Lyon 8ème - Marius Berliet,45.7409019,4.862730026,2,2
@@ -759,7 +759,7 @@ france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,453,Meyzieu - Gare,
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,454,Lyon 9ème - La Duchère - Martinière,45.785472869873,4.79502010345459,2,
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,455,Champagne-au-Mont-d'Or,45.7975022796652,4.78995426134665,1,1
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,456,Lyon 5ème - Saint-Paul,45.765977912525,4.82823429460604,2,2
-france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,457,Lyon 5ème - Vieux-Lyon,45.760311126709,4.82636022567749,2,2
+france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,457,Lyon 5ème - Vieux-Lyon,45.760311126709,4.82636022567749,2,1
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,458,Lyon 5ème - Ménival,45.7568893432617,4.78372716903687,2,2
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,459,Villeurbanne - Buers,45.7748489379883,4.888023853302,3,2
 france,citiz_en_autopartage_metropole_de_lyon,SPL Mobilités,460,Villeurbanne - Gratte-Ciel Nord,45.7710451485516,4.88173968230606,4,4
@@ -817,7 +817,6 @@ france,citiz_gironde,Autocool,1919,Jardin Botanique / Abadie,44.84374,-0.5570683
 france,citiz_gironde,Autocool,1920,Barbey / Vilaris,44.8264864668885,-0.564075476329607,2,2
 france,citiz_gironde,Autocool,1963,Albert 1er / Cabié,44.814271590965,-0.570000673971072,2,1
 france,citiz_gironde,Autocool,1964,Saint Augustin,44.8326523284829,-0.610325958711505,2,1
-france,citiz_gironde,Autocool,1965,Amédée Larrieu,44.8308735647647,-0.581224573970205,2,
 france,citiz_gironde,Autocool,1966,Martyrs / Vercingétorix,44.8425498453989,-0.584978716297957,2,1
 france,citiz_gironde,Autocool,601,Carnot (Parc Bordelais),44.851314544677734,-0.5962259769439697,4,3
 france,citiz_gironde,Autocool,602,Terres-Neuves,44.81455612182617,-0.550466001033783,4,3
@@ -969,7 +968,7 @@ france,citiz_grand_est,SCIC Autotrement,136,Poteries Tram (Poteries),48.58326339
 france,citiz_grand_est,SCIC Autotrement,137,Rivetoile (Neudorf),48.573116302490234,7.762228012084961,2,1
 france,citiz_grand_est,SCIC Autotrement,138,Gare de Saint-Louis,47.59095764160156,7.556440830230713,3,2
 france,citiz_grand_est,SCIC Autotrement,139,St Thomas (Grande-île),48.57903289794922,7.745954990386963,4,3
-france,citiz_grand_est,SCIC Autotrement,140,Bateliers (Krutenau),48.58099365234375,7.75630521774292,2,2
+france,citiz_grand_est,SCIC Autotrement,140,Bateliers (Krutenau),48.58099365234375,7.75630521774292,2,1
 france,citiz_grand_est,SCIC Autotrement,141,Brasserie (Cronenbourg),48.5941047668457,7.716079235076904,3,2
 france,citiz_grand_est,SCIC Autotrement,142,E3 - Vienne,48.61240005493164,7.717436790466309,3,2
 france,citiz_grand_est,SCIC Autotrement,143,Ziegelau (Neudorf),48.56533432006836,7.767844200134277,1,1
@@ -1030,7 +1029,7 @@ france,citiz_grand_est,SCIC Autotrement,1759,Rue de la Tour (Koenigshoffen),48.5
 france,citiz_grand_est,SCIC Autotrement,176,St Joseph,48.08226013183594,7.347602844238281,2,1
 france,citiz_grand_est,SCIC Autotrement,1760,Besançon (Neudorf),48.570297,7.754501,2,1
 france,citiz_grand_est,SCIC Autotrement,1761,Orbey (Neudorf),48.564103,7.773315,1,1
-france,citiz_grand_est,SCIC Autotrement,1762,Klebsau (Neuhof),48.540208,7.768346,2,1
+france,citiz_grand_est,SCIC Autotrement,1762,Klebsau (Neuhof),48.540208,7.768346,2,
 france,citiz_grand_est,SCIC Autotrement,1764,Geiler (Orangerie),48.586461,7.769153,1,1
 france,citiz_grand_est,SCIC Autotrement,1765,Stoeber (Orangerie),48.591087,7.768482,1,1
 france,citiz_grand_est,SCIC Autotrement,1766,Finkwiller (Grande-île),48.579322,7.741154,1,1
@@ -1092,13 +1091,12 @@ france,citiz_grand_est,SCIC Autotrement,195,Rives du Bohrie - Roselière,48.5494
 france,citiz_grand_est,SCIC Autotrement,196,Rives du Bohrie - Crèche,48.55192565917969,7.706169128417969,2,1
 france,citiz_grand_est,SCIC Autotrement,197,Muse - Amphithéatre,49.10567855834961,6.181794166564941,2,1
 france,citiz_grand_est,SCIC Autotrement,199,Nouvelle Ville - Coeur Impérial,49.10590362548828,6.168351173400879,2,1
-france,citiz_grand_est,SCIC Autotrement,200,Austerlitz (Bourse) - électrique,48.57777786254883,7.751948833465576,1,
 france,citiz_grand_est,SCIC Autotrement,201,Fonderie,47.739261627197266,7.33082389831543,3,1
 france,citiz_grand_est,SCIC Autotrement,202,Cité Administrative,47.755401611328125,7.333731174468994,2,1
 france,citiz_grand_est,SCIC Autotrement,203,République - Joffre,47.74557876586914,7.342142105102539,1,1
 france,citiz_grand_est,SCIC Autotrement,204,Dornach,47.74665069580078,7.307722091674805,1,1
 france,citiz_grand_est,SCIC Autotrement,205,Queuleu - Plantières,49.111629486083984,6.190110206604004,2,1
-france,citiz_grand_est,SCIC Autotrement,206,Foulons (Montagne Verte),48.57392883300781,7.726622104644775,3,2
+france,citiz_grand_est,SCIC Autotrement,206,Foulons (Montagne Verte),48.57392883300781,7.726622104644775,3,3
 france,citiz_grand_est,SCIC Autotrement,208,Grand Coeur,48.68482971191406,6.182030200958252,4,2
 france,citiz_grand_est,SCIC Autotrement,209,Hôtel de Ville de Nancy,48.69248962402344,6.183746814727783,2,1
 france,citiz_grand_est,SCIC Autotrement,212,Mairie de La Wantzenau,48.657678,7.827566,2,1
@@ -1129,10 +1127,10 @@ france,citiz_grand_est,SCIC Autotrement,259,Porte Jeune,47.7507209777832,7.34101
 france,citiz_grand_est,SCIC Autotrement,260,Prairies du Canal,48.52821731567383,7.7272210121154785,1,1
 france,citiz_grand_est,SCIC Autotrement,261,Papeterie (Robertsau),48.61094665527344,7.781879901885986,2,1
 france,citiz_grand_est,SCIC Autotrement,262,Renaissance Lejeune (Robertsau),48.61261749267578,7.787964820861816,2,1
-france,citiz_grand_est,SCIC Autotrement,264,Stade - Rue de la Paix,48.60762405395508,7.6860737800598145,2,1
+france,citiz_grand_est,SCIC Autotrement,264,Stade - Rue de la Paix,48.60762405395508,7.6860737800598145,2,
 france,citiz_grand_est,SCIC Autotrement,265,Ecole Bauernhof,48.578922271728516,7.689611911773682,2,1
 france,citiz_grand_est,SCIC Autotrement,266,Spielmann (Bourse),48.575897216796875,7.752699851989746,3,2
-france,citiz_grand_est,SCIC Autotrement,267,Mozart (Orangerie),48.58729553222656,7.7751641273498535,2,1
+france,citiz_grand_est,SCIC Autotrement,267,Mozart (Orangerie),48.58729553222656,7.7751641273498535,2,
 france,citiz_grand_est,SCIC Autotrement,268,Gare de Colmar - Est - Place de la Gare,48.07313919067383,7.347904205322266,3,3
 france,citiz_grand_est,SCIC Autotrement,269,Grenouillère,48.077213287353516,7.364284038543701,3,2
 france,citiz_grand_est,SCIC Autotrement,270,Jean Macé (Meinau),48.55618667602539,7.749269962310791,4,2
@@ -1166,7 +1164,7 @@ france,citiz_grand_est,SCIC Autotrement,66,Les Halles P2  (Gare),48.586845397949
 france,citiz_grand_est,SCIC Autotrement,67,Londres (Esplanade),48.579185485839844,7.770557880401611,5,4
 france,citiz_grand_est,SCIC Autotrement,68,Rotonde (Cronenbourg),48.5912971496582,7.725094795227051,4,3
 france,citiz_grand_est,SCIC Autotrement,69,Rives de l'Aar,48.599754333496094,7.753936767578125,4,3
-france,citiz_grand_est,SCIC Autotrement,70,Austerlitz (Bourse),48.578216552734375,7.751718044281006,6,5
+france,citiz_grand_est,SCIC Autotrement,70,Austerlitz (Bourse),48.578216552734375,7.751718044281006,6,6
 france,citiz_grand_est,SCIC Autotrement,71,Ste Aurélie (Gare),48.582916259765625,7.732975006103516,4,3
 france,citiz_grand_est,SCIC Autotrement,72,Ciarus (Tribunal),48.589326,7.746746,3,2
 france,citiz_grand_est,SCIC Autotrement,73,Centre - Cours de l'Illiade,48.527000427246094,7.710024833679199,3,2
@@ -1178,7 +1176,7 @@ france,citiz_grand_est,SCIC Autotrement,78,Turenne (Contades),48.58934783935547,
 france,citiz_grand_est,SCIC Autotrement,80,Wodli (Gare),48.5871467590332,7.736742973327637,7,5
 france,citiz_grand_est,SCIC Autotrement,81,Boecklin (Robertsau),48.59812545776367,7.776947021484375,4,3
 france,citiz_grand_est,SCIC Autotrement,82,Gare de Colmar - Ouest - Rue du Tir,48.07369613647461,7.346710205078125,3,2
-france,citiz_grand_est,SCIC Autotrement,83,Broglie (Grande-île),48.58550262451172,7.749701023101807,4,1
+france,citiz_grand_est,SCIC Autotrement,83,Broglie (Grande-île),48.58550262451172,7.749701023101807,4,
 france,citiz_grand_est,SCIC Autotrement,84,Petite France Ste Marguerite (Gare),48.58057403564453,7.736602783203125,4,4
 france,citiz_grand_est,SCIC Autotrement,85,Schluthfeld (Neudorf),48.56834,7.752224,6,2
 france,citiz_grand_est,SCIC Autotrement,86,Colonne,48.540095,7.737027,2,1
@@ -1297,7 +1295,7 @@ france,citiz_hauts_de_france,Lilas Autopartage,543,MOULINS,50.622379302978516,3.
 france,citiz_hauts_de_france,Lilas Autopartage,597,REPUBLIQUE,50.63155746459961,3.064563035964966,3,2
 france,citiz_hauts_de_france,Lilas Autopartage,713,LYCÉE PASTEUR,50.6412239074707,3.0695536136627197,4,3
 france,citiz_hauts_de_france,Lilas Autopartage,714,SAINT SEBASTIEN,50.64738845825195,3.06020188331604,3,2
-france,citiz_la_rochelle,Citiz La Rochelle,1503,ARSENAL,46.1595916748047,-1.1486599445343,2,2
+france,citiz_la_rochelle,Citiz La Rochelle,1503,ARSENAL,46.1595916748047,-1.1486599445343,2,3
 france,citiz_la_rochelle,Citiz La Rochelle,1504,PREFECTURE,46.1569938659668,-1.15671098232269,2,2
 france,citiz_la_rochelle,Citiz La Rochelle,1505,GARE,46.1524963378906,-1.14764201641083,2,2
 france,citiz_la_rochelle,Citiz La Rochelle,1506,VERDUN,46.1629219055176,-1.15442299842834,2,4
@@ -1432,7 +1430,7 @@ france,citiz_occitanie,Mobilib,1365,Marengo Parking Indigo,43.6113700866699,1.45
 france,citiz_occitanie,Mobilib,1366,Patte d'oie,43.5959625244141,1.42255795001984,2,2
 france,citiz_occitanie,Mobilib,1367,Jean Jaurès,43.6055016,1.4495373,2,2
 france,citiz_occitanie,Mobilib,1368,Compans Caffarelli,43.6109085083008,1.43705201148987,3,3
-france,citiz_occitanie,Mobilib,1369,Grand Rond,43.5958061218262,1.45490300655365,2,2
+france,citiz_occitanie,Mobilib,1369,Grand Rond,43.5958061218262,1.45490300655365,2,1
 france,citiz_occitanie,Mobilib,1370,Héraclès,43.6087188720703,1.43021297454834,2,2
 france,citiz_occitanie,Mobilib,1371,Carmes,43.5972595214844,1.44472897052765,2,2
 france,citiz_occitanie,Mobilib,1372,Palais de Justice,43.5916557312012,1.44329297542572,2,2
@@ -1591,41 +1589,41 @@ france,citiz_provence,Autopartage Provence,1479,Camas George,43.29462,5.3978,2,2
 france,citiz_provence,Autopartage Provence,1480,Clemenceau,43.2994003295898,5.39719486236572,10,4
 france,citiz_provence,Autopartage Provence,1481,Voltaire Electrique FLEX,43.3024864196777,5.38409614562988,2,
 france,citiz_provence,Autopartage Provence,1482,Sidi Brahim Electrique FLEX,43.2975196838379,5.40005922317505,2,1
-france,citiz_rennes_metropole,SPL Citédia Métropole,1561,Anatole France,48.11841363,-1.689228386,3,4
+france,citiz_rennes_metropole,SPL Citédia Métropole,1561,Anatole France,48.11841363,-1.689228386,3,3
 france,citiz_rennes_metropole,SPL Citédia Métropole,1562,Antrain,48.12249667,-1.669462967,2,2
 france,citiz_rennes_metropole,SPL Citédia Métropole,1563,Beaulieu-Université,48.12265895,-1.639128241,2,3
 france,citiz_rennes_metropole,SPL Citédia Métropole,1564,Beauregard,48.12870056,-1.698017467,2,2
 france,citiz_rennes_metropole,SPL Citédia Métropole,1565,Bourg l'Evêque,48.11326845,-1.693479126,1,1
 france,citiz_rennes_metropole,SPL Citédia Métropole,1566,Croix Saint-Hélier,48.1031379699707,-1.66221594810486,2,2
-france,citiz_rennes_metropole,SPL Citédia Métropole,1567,Chézy-Dinan,48.113363,-1.686165,7,7
+france,citiz_rennes_metropole,SPL Citédia Métropole,1567,Chézy-Dinan,48.113363,-1.686165,7,6
 france,citiz_rennes_metropole,SPL Citédia Métropole,1568,Cimetière de l'Est,48.10395179,-1.649581325,3,3
-france,citiz_rennes_metropole,SPL Citédia Métropole,1569,Liberté,48.10719847,-1.674557443,3,3
+france,citiz_rennes_metropole,SPL Citédia Métropole,1569,Liberté,48.10719847,-1.674557443,3,2
 france,citiz_rennes_metropole,SPL Citédia Métropole,1570,Clemenceau,48.09250217,-1.674224375,4,3
-france,citiz_rennes_metropole,SPL Citédia Métropole,1571,Cleunay,48.100327,-1.707336882,2,2
+france,citiz_rennes_metropole,SPL Citédia Métropole,1571,Cleunay,48.100327,-1.707336882,2,1
 france,citiz_rennes_metropole,SPL Citédia Métropole,1572,Colombier,48.104881,-1.680479,6,5
 france,citiz_rennes_metropole,SPL Citédia Métropole,1573,Jules Ferry,48.1183019,-1.669649179,3,4
-france,citiz_rennes_metropole,SPL Citédia Métropole,1574,Gare Sud,48.1020698,-1.673225,13,13
-france,citiz_rennes_metropole,SPL Citédia Métropole,1575,Henri Fréville,48.08749656,-1.674296068,3,4
+france,citiz_rennes_metropole,SPL Citédia Métropole,1574,Gare Sud,48.1020698,-1.673225,15,13
+france,citiz_rennes_metropole,SPL Citédia Métropole,1575,Henri Fréville,48.08749656,-1.674296068,3,3
 france,citiz_rennes_metropole,SPL Citédia Métropole,1576,Place Hoche,48.11548941,-1.676996062,4,4
-france,citiz_rennes_metropole,SPL Citédia Métropole,1577,Jacques Cartier,48.09816825,-1.675266736,5,4
+france,citiz_rennes_metropole,SPL Citédia Métropole,1577,Jacques Cartier,48.09816825,-1.675266736,5,5
 france,citiz_rennes_metropole,SPL Citédia Métropole,1578,Kléber,48.1108344,-1.673151,5,5
 france,citiz_rennes_metropole,SPL Citédia Métropole,1579,La Poterie,48.08764265,-1.647027692,5,6
-france,citiz_rennes_metropole,SPL Citédia Métropole,1580,Laënnec,48.1066697,-1.665991616,3,6
-france,citiz_rennes_metropole,SPL Citédia Métropole,1581,Le Mail,48.1088491,-1.693434781,4,6
+france,citiz_rennes_metropole,SPL Citédia Métropole,1580,Laënnec,48.1066697,-1.665991616,3,4
+france,citiz_rennes_metropole,SPL Citédia Métropole,1581,Le Mail,48.1088491,-1.693434781,4,5
 france,citiz_rennes_metropole,SPL Citédia Métropole,1582,La Criée,48.10850703,-1.679702915,3,4
-france,citiz_rennes_metropole,SPL Citédia Métropole,1583,Mabilais,48.10634984,-1.69392268,2,3
+france,citiz_rennes_metropole,SPL Citédia Métropole,1583,Mabilais,48.10634984,-1.69392268,2,2
 france,citiz_rennes_metropole,SPL Citédia Métropole,1584,Metz/Sévigné,48.11604157,-1.658378604,2,2
-france,citiz_rennes_metropole,SPL Citédia Métropole,1585,Puits Mauger,48.1055846,-1.683548045,4,6
+france,citiz_rennes_metropole,SPL Citédia Métropole,1585,Puits Mauger,48.1055846,-1.683548045,4,4
 france,citiz_rennes_metropole,SPL Citédia Métropole,1587,Rue de Fougères,48.12308558,-1.660200214,2,1
 france,citiz_rennes_metropole,SPL Citédia Métropole,1588,Rue de Lorient,48.1092077851628,-1.7082446869274373,1,1
 france,citiz_rennes_metropole,SPL Citédia Métropole,1589,Sainte-Thérèse,48.09488435,-1.66399847,2,2
 france,citiz_rennes_metropole,SPL Citédia Métropole,1590,Saint-Malo,48.11845389,-1.680497776,2,2
 france,citiz_rennes_metropole,SPL Citédia Métropole,1591,Sergent Maginot,48.11002424,-1.659421599,4,2
-france,citiz_rennes_metropole,SPL Citédia Métropole,1592,Villejean-Université,48.12108647,-1.705115935,4,4
+france,citiz_rennes_metropole,SPL Citédia Métropole,1592,Villejean-Université,48.12108647,-1.705115935,4,5
 france,citiz_rennes_metropole,SPL Citédia Métropole,1594,Pigeon Blanc,48.09021704,-1.692572825,1,2
 france,citiz_rennes_metropole,SPL Citédia Métropole,1595,Les Gayeulles,48.12937426,-1.657465549,2,4
 france,citiz_rennes_metropole,SPL Citédia Métropole,1596,Saint-Martin,48.12584414,-1.685595182,2,2
-france,citiz_rennes_metropole,SPL Citédia Métropole,1597,Triangle,48.08679505,-1.661037694,4,7
+france,citiz_rennes_metropole,SPL Citédia Métropole,1597,Triangle,48.08679505,-1.661037694,4,5
 france,citiz_rennes_metropole,SPL Citédia Métropole,1598,La Courrouze,48.09687648,-1.699017069,3,3
 france,citiz_rennes_metropole,SPL Citédia Métropole,1599,Gares,48.10451464,-1.671628134,2,1
 france,citiz_rennes_metropole,SPL Citédia Métropole,1600,Cesson-Sévigné - Via Silva,48.1312405,-1.621079622,2,2
@@ -1643,7 +1641,7 @@ france,citiz_rennes_metropole,SPL Citédia Métropole,1646,Saint-Grégoire - For
 france,citiz_rennes_metropole,SPL Citédia Métropole,1653,Joliot-Curie - Chateaubriand,48.125128,-1.651675,2,3
 france,citiz_rennes_metropole,SPL Citédia Métropole,1683,Pilate,48.093845,-1.69075,2,2
 france,citiz_rennes_metropole,SPL Citédia Métropole,1748,République - Saint-Germain,48.10935,-1.675827,2,2
-france,citiz_rennes_metropole,SPL Citédia Métropole,1749,Les Lices,48.11122,-1.685982,2,4
+france,citiz_rennes_metropole,SPL Citédia Métropole,1749,Les Lices,48.11122,-1.685982,2,3
 france,citiz_rennes_metropole,SPL Citédia Métropole,1805,Saint-Erblon - Mairie,48.018021,-1.651122,2,2
 france,citiz_rennes_metropole,SPL Citédia Métropole,1821,Combes,48.0936992,-1.672566,1,1
 france,citiz_rennes_metropole,SPL Citédia Métropole,1840,Calmette,48.09506538090691,-1.6500548495451473,1,1
@@ -1779,32 +1777,19 @@ france,clem-france,Clem',clem-20618,AUREC - Maison des Associations - Dacia 01 N
 france,clem-france,Clem',clem-20619,AUREC - Maison des Associations - Dacia 02 N 449,45.36991,4.20053,1,
 france,clem-france,Clem',clem-20620,AUREC Maison des Associations - Berlingo N 025,45.36991,4.20053,1,
 france,clem-france,Clem',clem-20622,REMI -  Les Villages Voveens 2,48.275278,1.628611,1,
-france,clem-france,Clem',clem-20622,REMI -  Les Villages Voveens 2,48.275278,1.628611,1,
-france,clem-france,Clem',clem-20624,REMI - Toury - Avenue de la Gare,48.193889,1.939444,1,
 france,clem-france,Clem',clem-20624,REMI - Toury - Avenue de la Gare,48.193889,1.939444,1,
 france,clem-france,Clem',clem-20626,REMI Chateau Renard SuperU 2,47.929555,2.925371,1,
-france,clem-france,Clem',clem-20626,REMI Chateau Renard SuperU 2,47.929555,2.925371,1,
-france,clem-france,Clem',clem-20628,REMI - Courtenay - Place Honore Combe 02,48.039167,3.056111,1,
 france,clem-france,Clem',clem-20628,REMI - Courtenay - Place Honore Combe 02,48.039167,3.056111,1,
 france,clem-france,Clem',clem-20630,REMI - Argenton 1 - Parking gare,46.591754,1.517832,1,
-france,clem-france,Clem',clem-20630,REMI - Argenton 1 - Parking gare,46.591754,1.517832,1,
-france,clem-france,Clem',clem-20631,REMI - Argenton 2 - Parking gare,46.591742,1.517808,1,
 france,clem-france,Clem',clem-20631,REMI - Argenton 2 - Parking gare,46.591742,1.517808,1,
 france,clem-france,Clem',clem-20632,Prugnanes - Station Forage - Dacia Spring,42.824394,2.432547,1,
 france,clem-france,Clem',clem-20634,REMI - Plou - Brouillamnon,47.01466,2.15457,1,
-france,clem-france,Clem',clem-20634,REMI - Plou - Brouillamnon,47.01466,2.15457,1,
 france,clem-france,Clem',clem-20636,REMI - Civray - Rue de la Garenne,46.967097,2.174228,1,
-france,clem-france,Clem',clem-20636,REMI - Civray - Rue de la Garenne,46.967097,2.174228,1,
-france,clem-france,Clem',clem-20638,REMI - Lunery - parking via rue A. Noblet ,46.935757,2.268662,1,
 france,clem-france,Clem',clem-20638,REMI - Lunery - parking via rue A. Noblet ,46.935757,2.268662,1,
 france,clem-france,Clem',clem-20642,QUARTUS BUSSY - AGORA PARC 2 - 01,48.839466,2.736195,1,
 france,clem-france,Clem',clem-20644,REMI Bracieux Place Hotel,47.54933,1.542481,1,
-france,clem-france,Clem',clem-20644,REMI Bracieux Place Hotel,47.54933,1.542481,1,
-france,clem-france,Clem',clem-20646,REMI - MONTLIVAULT - GRAND RUE ,47.638772,1.44387,1,
 france,clem-france,Clem',clem-20646,REMI - MONTLIVAULT - GRAND RUE ,47.638772,1.44387,1,
 france,clem-france,Clem',clem-20648,REMI - Neuille Pont Pierre ,47.54747,0.547423,1,
-france,clem-france,Clem',clem-20648,REMI - Neuille Pont Pierre ,47.54747,0.547423,1,
-france,clem-france,Clem',clem-20650,REMI - St Paterne Racan ,47.604114,0.478482,1,
 france,clem-france,Clem',clem-20650,REMI - St Paterne Racan ,47.604114,0.478482,1,
 france,clem-france,Clem',clem-20652,MOUVAUTO - CAPSO - Fauquembergues ,50.603272,2.096866,1,
 france,clem-france,Clem',clem-20654,MOUVAUTO - CAPSO - SAINT OMER GARE,50.753804,2.266121,1,
@@ -1964,57 +1949,31 @@ france,clem-france,Clem',clem-23667,MOUVNGO - Neuvillalais R5-2,48.155325,-0.000
 france,clem-france,Clem',clem-23669,MOUVNGO - Rouez R5-1,48.141673,-0.115108,1,
 france,clem-france,Clem',clem-23673,MOUVNGO - Rouesse-Vasse R5-1,48.159739,-0.197897,1,
 france,clem-france,Clem',clem-23681,REMI - Chateau la Valliere e208,47.547766,0.320078,1,
-france,clem-france,Clem',clem-23681,REMI - Chateau la Valliere e208,47.547766,0.320078,1,
-france,clem-france,Clem',clem-23687,REMI - Ambillou 2,47.452508,0.446657,1,
 france,clem-france,Clem',clem-23687,REMI - Ambillou 2,47.452508,0.446657,1,
 france,clem-france,Clem',clem-23691,REMI - Savigné sur Lathan e208,47.444161,0.323078,1,
-france,clem-france,Clem',clem-23691,REMI - Savigné sur Lathan e208,47.444161,0.323078,1,
-france,clem-france,Clem',clem-23697,REMI - Chateaumeillant e208,46.561918,2.198948,1,
 france,clem-france,Clem',clem-23697,REMI - Chateaumeillant e208,46.561918,2.198948,1,
 france,clem-france,Clem',clem-23701,REMI - Sainte Solange e208,47.136262,2.550945,1,
-france,clem-france,Clem',clem-23701,REMI - Sainte Solange e208,47.136262,2.550945,1,
-france,clem-france,Clem',clem-23709,REMI - Lucay le Male,47.12385,1.43714,1,
 france,clem-france,Clem',clem-23709,REMI - Lucay le Male,47.12385,1.43714,1,
 france,clem-france,Clem',clem-23713,REMI - Mezieres en Brenne,46.81995,1.207862,1,
-france,clem-france,Clem',clem-23713,REMI - Mezieres en Brenne,46.81995,1.207862,1,
-france,clem-france,Clem',clem-23717,REMI - Martizay e208,46.8077,1.043161,1,
 france,clem-france,Clem',clem-23717,REMI - Martizay e208,46.8077,1.043161,1,
 france,clem-france,Clem',clem-23721,REMI - Saulzais le Potier,46.598525,2.49558,1,
-france,clem-france,Clem',clem-23721,REMI - Saulzais le Potier,46.598525,2.49558,1,
-france,clem-france,Clem',clem-23725,REMI - Selles sur Cher,47.281872,1.546251,1,
 france,clem-france,Clem',clem-23725,REMI - Selles sur Cher,47.281872,1.546251,1,
 france,clem-france,Clem',clem-23745,CATILLON FUMECHON PKG Mairie,49.51709,2.37005,1,
 france,clem-france,Clem',clem-23753,REMI - Vasselay,47.157742,2.38862,1,
-france,clem-france,Clem',clem-23753,REMI - Vasselay,47.157742,2.38862,1,
-france,clem-france,Clem',clem-23757,REMI - Mondoubleau,47.98171,0.896571,1,
 france,clem-france,Clem',clem-23757,REMI - Mondoubleau,47.98171,0.896571,1,
 france,clem-france,Clem',clem-23761,REMI - Sarge-sur-Braye,47.922177,0.852787,1,
-france,clem-france,Clem',clem-23761,REMI - Sarge-sur-Braye,47.922177,0.852787,1,
-france,clem-france,Clem',clem-23765,REMI - Couetron au perche,48.0359,0.926874,1,
 france,clem-france,Clem',clem-23765,REMI - Couetron au perche,48.0359,0.926874,1,
 france,clem-france,Clem',clem-23769,REMI - Montrichard,47.343578,1.171953,1,
-france,clem-france,Clem',clem-23769,REMI - Montrichard,47.343578,1.171953,1,
-france,clem-france,Clem',clem-23773,REMI - Noyers sur Cher,47.286564,1.383978,1,
 france,clem-france,Clem',clem-23773,REMI - Noyers sur Cher,47.286564,1.383978,1,
 france,clem-france,Clem',clem-23777,REMI - Ecueille,47.084381,1.345943,1,
-france,clem-france,Clem',clem-23777,REMI - Ecueille,47.084381,1.345943,1,
-france,clem-france,Clem',clem-23781,REMI - Dangeau,48.20869,1.28756,1,
 france,clem-france,Clem',clem-23781,REMI - Dangeau,48.20869,1.28756,1,
 france,clem-france,Clem',clem-23785,REMI - Sancheville,48.1924,1.57479,1,
-france,clem-france,Clem',clem-23785,REMI - Sancheville,48.1924,1.57479,1,
-france,clem-france,Clem',clem-23789,REMI - Brou,48.21243,1.16593,1,
 france,clem-france,Clem',clem-23789,REMI - Brou,48.21243,1.16593,1,
 france,clem-france,Clem',clem-23793,REMI - Baugy 2,47.082241,2.729408,1,
-france,clem-france,Clem',clem-23793,REMI - Baugy 2,47.082241,2.729408,1,
-france,clem-france,Clem',clem-23797,REMI - Germiny l exempt,46.9181,2.8983,1,
 france,clem-france,Clem',clem-23797,REMI - Germiny l exempt,46.9181,2.8983,1,
 france,clem-france,Clem',clem-23801,REMI - Fay-aux-Loges,47.927802,2.137144,1,
-france,clem-france,Clem',clem-23801,REMI - Fay-aux-Loges,47.927802,2.137144,1,
-france,clem-france,Clem',clem-23805,REMI - Chateau-Renault 1,47.587379,0.902143,1,
 france,clem-france,Clem',clem-23805,REMI - Chateau-Renault 1,47.587379,0.902143,1,
 france,clem-france,Clem',clem-23807,REMI - Chateau-Renault 2,47.587379,0.902143,1,
-france,clem-france,Clem',clem-23807,REMI - Chateau-Renault 2,47.587379,0.902143,1,
-france,clem-france,Clem',clem-23809,REMI - Bonneval,48.185731,1.387844,1,
 france,clem-france,Clem',clem-23809,REMI - Bonneval,48.185731,1.387844,1,
 france,clem-france,Clem',clem-23943,Saint Amand Voiturette HA-390-PQ,45.56918,3.63499,1,
 france,clem-france,Clem',clem-23944,Pontgibaud Voiturette HA-650-PQ,45.833404,2.852828,1,
@@ -2026,8 +1985,6 @@ france,clem-france,Clem',clem-23949,Ambert Scooter HC-020-LJ,45.550682,3.738078,
 france,clem-france,Clem',clem-23950,Saint-Eloy Scooter HC-924-LH,46.17454,2.839275,1,
 france,clem-france,Clem',clem-23951,Saint-Eloy Voiturette HF-405-KT,46.17454,2.839275,1,
 france,clem-france,Clem',clem-23959,REMI - Mereau,47.1631,2.0503,1,
-france,clem-france,Clem',clem-23959,REMI - Mereau,47.1631,2.0503,1,
-france,clem-france,Clem',clem-23961,REMI - Avord 2,47.034908,2.652578,1,
 france,clem-france,Clem',clem-23961,REMI - Avord 2,47.034908,2.652578,1,
 france,clem-france,Clem',clem-23965,LANGOAT,48.75132,-3.27997,1,
 france,clem-france,Clem',clem-23969,Saint Pierre des Nids,48.399757,-0.096871,1,
@@ -2039,20 +1996,12 @@ france,clem-france,Clem',clem-23993,Le Camelinat -Parc des Bergeres 1,48.98243,1
 france,clem-france,Clem',clem-23995,Le Camelinat -Parc des Bergeres 2,48.98243,1.71013,1,
 france,clem-france,Clem',clem-23997,MOUVNGO -Precigne Pkg salle des fetes,47.764526,-0.323992,1,
 france,clem-france,Clem',clem-24001,REMI - Tigy,47.795277,2.200133,1,
-france,clem-france,Clem',clem-24001,REMI - Tigy,47.795277,2.200133,1,
-france,clem-france,Clem',clem-24005,REMI - Chatillon-sur-Loire,47.59075,2.74866,1,
 france,clem-france,Clem',clem-24005,REMI - Chatillon-sur-Loire,47.59075,2.74866,1,
 france,clem-france,Clem',clem-24009,REMI - Issoudun 1,46.947633,1.985663,1,
-france,clem-france,Clem',clem-24009,REMI - Issoudun 1,46.947633,1.985663,1,
-france,clem-france,Clem',clem-24011,REMI - Issoudun 2,46.947633,1.985663,1,
 france,clem-france,Clem',clem-24011,REMI - Issoudun 2,46.947633,1.985663,1,
 france,clem-france,Clem',clem-24013,REMI - Neuvy st Sepulchre,46.596039,1.80667,1,
-france,clem-france,Clem',clem-24013,REMI - Neuvy st Sepulchre,46.596039,1.80667,1,
-france,clem-france,Clem',clem-24019,REMI - Mery sur Cher,47.246594,1.987613,1,
 france,clem-france,Clem',clem-24019,REMI - Mery sur Cher,47.246594,1.987613,1,
 france,clem-france,Clem',clem-24021,REMI - Briare,47.6414,2.7323,1,
-france,clem-france,Clem',clem-24021,REMI - Briare,47.6414,2.7323,1,
-france,clem-france,Clem',clem-24025,REMI - Jouet sur l'Aubois,47.0454,2.9878,1,
 france,clem-france,Clem',clem-24025,REMI - Jouet sur l'Aubois,47.0454,2.9878,1,
 france,clem-france,Clem',clem-24029,On y va avec l autopartage St Eloy R5,46.16564,2.832809,1,
 france,clem-france,Clem',clem-24033,CCSPSL-GARE DE GANNAT,46.0974,3.20437,1,
@@ -2090,21 +2039,13 @@ france,clem-france,Clem',clem-24271,NiVa Montsauche-Les Settons,47.21472,4.02486
 france,clem-france,Clem',clem-24275,PORNICHET L'ESTIVALE 1-17,47.2639,-2.3398,1,
 france,clem-france,Clem',clem-24277,PORNICHET L'ESTIVALE 2-18,47.2639,-2.3398,1,
 france,clem-france,Clem',clem-24283,Résidence Clos Mathilde,49.077535,-0.657933,1,
-france,clem-france,Clem',clem-24287,REMI - Lamotte-Beuvron,47.59825,2.02775,1,
-france,clem-france,Clem',clem-24287,REMI - Lamotte-Beuvron,47.59825,2.02775,1,
-france,clem-france,Clem',clem-24291,REMI - Nouan le Fuzelier,47.53592,2.03789,1,
+france,clem-france,Clem',clem-24287,REMI - Lamotte-Beuvron,47.593874,2.023085,1,
 france,clem-france,Clem',clem-24291,REMI - Nouan le Fuzelier,47.53592,2.03789,1,
 france,clem-france,Clem',clem-24295,REMI - La Guerche sur L Aubois,46.94798,2.948697,1,
-france,clem-france,Clem',clem-24295,REMI - La Guerche sur L Aubois,46.94798,2.948697,1,
-france,clem-france,Clem',clem-24299,REMI - Cluis,46.546697,1.748003,1,
 france,clem-france,Clem',clem-24299,REMI - Cluis,46.546697,1.748003,1,
 france,clem-france,Clem',clem-24311,REMI - Chateaudun,48.073252,1.337418,1,
-france,clem-france,Clem',clem-24311,REMI - Chateaudun,48.073252,1.337418,1,
-france,clem-france,Clem',clem-24347,REMI - Vallenay,46.80118,2.370663,1,
 france,clem-france,Clem',clem-24347,REMI - Vallenay,46.80118,2.370663,1,
 france,clem-france,Clem',clem-24351,REMI - Lignieres,46.752646,2.177992,1,
-france,clem-france,Clem',clem-24351,REMI - Lignieres,46.752646,2.177992,1,
-france,clem-france,Clem',clem-24355,REMI - La Chatre,46.581594,1.983361,1,
 france,clem-france,Clem',clem-24355,REMI - La Chatre,46.581594,1.983361,1,
 france,clem-france,Clem',clem-24379,NOISY LE GRAND - La Venelle,48.844097,2.538813,1,
 france,clem-france,Clem',clem-24383,Les Coteaux - Station Villennes 1,48.93762,1.99221,1,
@@ -2115,10 +2056,70 @@ france,clem-france,Clem',clem-24395,St Germain Laye - Res Armagis 2,48.898361,2.
 france,clem-france,Clem',clem-24399,St Germain Laye - Res Armagis 3,48.898361,2.083843,1,
 france,clem-france,Clem',clem-24403,POISSY CODOS 1,48.93236,2.04479,1,
 france,clem-france,Clem',clem-24405,POISSY CODOS 2,48.93236,2.04479,1,
+france,clem-france,Clem',clem-24431,RUE MADELEINE SALZGEBER 1,48.87391,2.19842,1,
+france,clem-france,Clem',clem-24433,RUE MADELEINE SALZGEBER 2,48.87391,2.19842,1,
 france,clem-france,Clem',clem-25776,Thiers Voiturette HJ-225-DC,45.848008,3.536623,1,
 france,clem-france,Clem',clem-25792,Aubière Scooter HM-102-BD,45.7553,3.1346,1,
 france,clem-france,Clem',clem-25802,Clermont-Fd Voiturette HG-438-QQ,45.848008,3.536623,1,
 france,clem-france,Clem',clem-25803,Paris Saclay 013-1 - Palaiseau - Vauve,48.714246,2.199165,1,
+france,clem-france,Clem',clem-26013,Res Promenade des jardins,48.6399,2.5741,1,
 france,clem-france,Clem',clem-522,CDC Habitat -  Quai de la Charente,48.898774,2.382875,1,
 france,clem-france,Clem',clem-523,CDC Habitat - Quai de la Charente,48.898774,2.382875,1,
 france,clem-france,Clem',clem-532,AMLI - Residence Jeunes Actifs - Choisy-le-Roi,48.769313,2.413633,1,
+france,clem-remi,Clem',clem-20622,REMI -  Les Villages Voveens 2,48.275278,1.628611,1,
+france,clem-remi,Clem',clem-20624,REMI - Toury - Avenue de la Gare,48.193889,1.939444,1,
+france,clem-remi,Clem',clem-20626,REMI Chateau Renard SuperU 2,47.929555,2.925371,1,
+france,clem-remi,Clem',clem-20628,REMI - Courtenay - Place Honore Combe 02,48.039167,3.056111,1,
+france,clem-remi,Clem',clem-20630,REMI - Argenton 1 - Parking gare,46.591754,1.517832,1,
+france,clem-remi,Clem',clem-20631,REMI - Argenton 2 - Parking gare,46.591742,1.517808,1,
+france,clem-remi,Clem',clem-20634,REMI - Plou - Brouillamnon,47.01466,2.15457,1,
+france,clem-remi,Clem',clem-20636,REMI - Civray - Rue de la Garenne,46.967097,2.174228,1,
+france,clem-remi,Clem',clem-20638,REMI - Lunery - parking via rue A. Noblet ,46.935757,2.268662,1,
+france,clem-remi,Clem',clem-20644,REMI Bracieux Place Hotel,47.54933,1.542481,1,
+france,clem-remi,Clem',clem-20646,REMI - MONTLIVAULT - GRAND RUE ,47.638772,1.44387,1,
+france,clem-remi,Clem',clem-20648,REMI - Neuille Pont Pierre ,47.54747,0.547423,1,
+france,clem-remi,Clem',clem-20650,REMI - St Paterne Racan ,47.604114,0.478482,1,
+france,clem-remi,Clem',clem-23681,REMI - Chateau la Valliere e208,47.547766,0.320078,1,
+france,clem-remi,Clem',clem-23687,REMI - Ambillou 2,47.452508,0.446657,1,
+france,clem-remi,Clem',clem-23691,REMI - Savigné sur Lathan e208,47.444161,0.323078,1,
+france,clem-remi,Clem',clem-23697,REMI - Chateaumeillant e208,46.561918,2.198948,1,
+france,clem-remi,Clem',clem-23701,REMI - Sainte Solange e208,47.136262,2.550945,1,
+france,clem-remi,Clem',clem-23709,REMI - Lucay le Male,47.12385,1.43714,1,
+france,clem-remi,Clem',clem-23713,REMI - Mezieres en Brenne,46.81995,1.207862,1,
+france,clem-remi,Clem',clem-23717,REMI - Martizay e208,46.8077,1.043161,1,
+france,clem-remi,Clem',clem-23721,REMI - Saulzais le Potier,46.598525,2.49558,1,
+france,clem-remi,Clem',clem-23725,REMI - Selles sur Cher,47.281872,1.546251,1,
+france,clem-remi,Clem',clem-23753,REMI - Vasselay,47.157742,2.38862,1,
+france,clem-remi,Clem',clem-23757,REMI - Mondoubleau,47.98171,0.896571,1,
+france,clem-remi,Clem',clem-23761,REMI - Sarge-sur-Braye,47.922177,0.852787,1,
+france,clem-remi,Clem',clem-23765,REMI - Couetron au perche,48.0359,0.926874,1,
+france,clem-remi,Clem',clem-23769,REMI - Montrichard,47.343578,1.171953,1,
+france,clem-remi,Clem',clem-23773,REMI - Noyers sur Cher,47.286564,1.383978,1,
+france,clem-remi,Clem',clem-23777,REMI - Ecueille,47.084381,1.345943,1,
+france,clem-remi,Clem',clem-23781,REMI - Dangeau,48.20869,1.28756,1,
+france,clem-remi,Clem',clem-23785,REMI - Sancheville,48.1924,1.57479,1,
+france,clem-remi,Clem',clem-23789,REMI - Brou,48.21243,1.16593,1,
+france,clem-remi,Clem',clem-23793,REMI - Baugy 2,47.082241,2.729408,1,
+france,clem-remi,Clem',clem-23797,REMI - Germiny l exempt,46.9181,2.8983,1,
+france,clem-remi,Clem',clem-23801,REMI - Fay-aux-Loges,47.927802,2.137144,1,
+france,clem-remi,Clem',clem-23805,REMI - Chateau-Renault 1,47.587379,0.902143,1,
+france,clem-remi,Clem',clem-23807,REMI - Chateau-Renault 2,47.587379,0.902143,1,
+france,clem-remi,Clem',clem-23809,REMI - Bonneval,48.185731,1.387844,1,
+france,clem-remi,Clem',clem-23959,REMI - Mereau,47.1631,2.0503,1,
+france,clem-remi,Clem',clem-23961,REMI - Avord 2,47.034908,2.652578,1,
+france,clem-remi,Clem',clem-24001,REMI - Tigy,47.795277,2.200133,1,
+france,clem-remi,Clem',clem-24005,REMI - Chatillon-sur-Loire,47.59075,2.74866,1,
+france,clem-remi,Clem',clem-24009,REMI - Issoudun 1,46.947633,1.985663,1,
+france,clem-remi,Clem',clem-24011,REMI - Issoudun 2,46.947633,1.985663,1,
+france,clem-remi,Clem',clem-24013,REMI - Neuvy st Sepulchre,46.596039,1.80667,1,
+france,clem-remi,Clem',clem-24019,REMI - Mery sur Cher,47.246594,1.987613,1,
+france,clem-remi,Clem',clem-24021,REMI - Briare,47.6414,2.7323,1,
+france,clem-remi,Clem',clem-24025,REMI - Jouet sur l'Aubois,47.0454,2.9878,1,
+france,clem-remi,Clem',clem-24287,REMI - Lamotte-Beuvron,47.593874,2.023085,1,
+france,clem-remi,Clem',clem-24291,REMI - Nouan le Fuzelier,47.53592,2.03789,1,
+france,clem-remi,Clem',clem-24295,REMI - La Guerche sur L Aubois,46.94798,2.948697,1,
+france,clem-remi,Clem',clem-24299,REMI - Cluis,46.546697,1.748003,1,
+france,clem-remi,Clem',clem-24311,REMI - Chateaudun,48.073252,1.337418,1,
+france,clem-remi,Clem',clem-24347,REMI - Vallenay,46.80118,2.370663,1,
+france,clem-remi,Clem',clem-24351,REMI - Lignieres,46.752646,2.177992,1,
+france,clem-remi,Clem',clem-24355,REMI - La Chatre,46.581594,1.983361,1,

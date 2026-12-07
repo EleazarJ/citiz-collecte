@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01T12:31+00:00",
+ "date": "2026-12-07T13:43+00:00",
  "sources": {
   "france": {
    "flux_gbfs": 181,
@@ -15,8 +15,8 @@
      "titre": "Autopartage Citiz Auvergne Rhône Alpes (AURA)",
      "url": "https://backend.citiz.fr/public/provider/5/gbfs/3.0/gbfs.json",
      "systeme": "citiz_auvergne_rhone_alpes",
-     "stations": 400,
-     "voitures": 545
+     "stations": 399,
+     "voitures": 543
     },
     {
      "titre": "Autopartage Citiz Bourgogne Franche-Comté BFC",
@@ -29,22 +29,22 @@
      "titre": "Autopartage Citiz Développement",
      "url": "https://backend.citiz.fr/public/provider/12/gbfs/3.0/gbfs.json",
      "systeme": "citiz_developpement",
-     "stations": 62,
-     "voitures": 89
+     "stations": 63,
+     "voitures": 90
     },
     {
      "titre": "Autopartage Citiz Gironde",
      "url": "https://backend.citiz.fr/public/provider/4/gbfs/v3.0/gbfs.json",
      "systeme": "citiz_gironde",
-     "stations": 103,
+     "stations": 102,
      "voitures": 203
     },
     {
      "titre": "Autopartage Citiz Grand Est",
      "url": "https://backend.citiz.fr/public/provider/1/gbfs/v3.0/gbfs.json",
      "systeme": "citiz_grand_est",
-     "stations": 290,
-     "voitures": 390
+     "stations": 289,
+     "voitures": 387
     },
     {
      "titre": "Autopartage Citiz Grand Poitiers",
@@ -65,14 +65,14 @@
      "url": "https://backend.citiz.fr/public/provider/18/gbfs/v3.0/gbfs.json",
      "systeme": "citiz_la_rochelle",
      "stations": 24,
-     "voitures": 29
+     "voitures": 30
     },
     {
      "titre": "Autopartage Citiz Métropole de Lyon",
      "url": "https://data.grandlyon.com/files/rdata/lpa_mobilite.donnees/gbfs.json",
      "systeme": "citiz_en_autopartage_metropole_de_lyon",
      "stations": 200,
-     "voitures": 464
+     "voitures": 463
     },
     {
      "titre": "Autopartage Citiz Nantes Métropole",
@@ -86,7 +86,7 @@
      "url": "https://backend.citiz.fr/public/provider/8/gbfs/3.0/gbfs.json",
      "systeme": "citiz_occitanie",
      "stations": 142,
-     "voitures": 255
+     "voitures": 254
     },
     {
      "titre": "Autopartage Citiz Pays Basque AUPA",
@@ -107,13 +107,13 @@
      "url": "https://backend.citiz.fr/public/provider/19/gbfs/v3.0/gbfs.json",
      "systeme": "citiz_rennes_metropole",
      "stations": 66,
-     "voitures": 186
+     "voitures": 174
     },
     {
      "titre": "Autopartage Clem",
      "url": "https://gbfs.clem.mobi/gbfs.json",
      "systeme": "clem-france",
-     "stations": 408,
+     "stations": 411,
      "voitures": null
     },
     {
@@ -132,7 +132,7 @@
     {
      "titre": "Autopartage Rémi Région Centre-Val de loire",
      "url": "https://gbfs.clem.mobi/remi/gbfs.json",
-     "systeme": "clem-france",
+     "systeme": "clem-remi",
      "stations": 57,
      "voitures": null
     }
@@ -151,7 +151,7 @@
     "Vélos et trottinettes Dott France": "HTTPError: HTTP Error 404: Not Found",
     "Vélos et trottinettes Dott Saint-Quentin-en-Yvelines": "HTTPError: HTTP Error 404: Not Found"
    },
-   "stations": 2123
+   "stations": 2124
   },
   "mobidata_bw": {
    "colonnes": [
@@ -174,9 +174,9 @@
     "realtime_data_outdated",
     "geometry"
    ],
-   "lignes": 5402,
+   "lignes": 5384,
    "sans_coordonnees": 0,
-   "stations": 5402
+   "stations": 5384
   },
   "suisse": {
    "fournisseurs_voiture": {
@@ -187,8 +187,8 @@
     "edrivecarsharing": "edrive carsharing AG",
     "2em_cars": "2EM Car Sharing"
    },
-   "stations": 5888,
-   "stations_tous_modes": 12891
+   "stations": 5889,
+   "stations_tous_modes": 12899
   }
  },
  "grille": {
@@ -244,6 +244,6 @@
     25000
    ]
   },
-  "cellules": 225759
+  "cellules": 225718
  }
 }
